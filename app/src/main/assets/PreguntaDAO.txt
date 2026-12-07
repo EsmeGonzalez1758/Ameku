@@ -1,0 +1,50 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class PreguntaDAO {
+    private DBHelper dbHelper;
+
+    public PreguntaDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarPregunta(Pregunta pregunta) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_PREGUNTA_TEXTO, pregunta.getTexto());
+        values.put(DBHelper.COLUMN_PREGUNTA_EXAMEN_ID, pregunta.getExamenId());
+
+        long id = db.insert(DBHelper.TABLE_PREGUNTAS, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<Pregunta> obtenerPreguntasPorExamen(int examenId) {
+        List<Pregunta> preguntas = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_PREGUNTAS, null, 
+            DBHelper.COLUMN_PREGUNTA_EXAMEN_ID + "=?", new String[]{String.valueOf(examenId)}, 
+            null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                Pregunta pregunta = new Pregunta();
+                pregunta.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_PREGUNTA_ID)));
+                pregunta.setTexto(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_PREGUNTA_TEXTO)));
+                pregunta.setExamenId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_PREGUNTA_EXAMEN_ID)));
+                preguntas.add(pregunta);
+            }
+            cursor.close();
+        }
+        db.close();
+        return preguntas;
+    }
+
+}

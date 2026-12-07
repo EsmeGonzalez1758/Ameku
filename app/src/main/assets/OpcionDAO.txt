@@ -1,0 +1,52 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class OpcionDAO {
+    private DBHelper dbHelper;
+
+    public OpcionDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarOpcion(Opcion opcion) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_OPCION_TEXTO, opcion.getTexto());
+        values.put(DBHelper.COLUMN_OPCION_ES_CORRECTA, opcion.getEsCorrecta());
+        values.put(DBHelper.COLUMN_OPCION_PREGUNTA_ID, opcion.getPreguntaId());
+
+        long id = db.insert(DBHelper.TABLE_OPCIONES, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<Opcion> obtenerOpcionesPorPregunta(int preguntaId) {
+        List<Opcion> opciones = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_OPCIONES, null, 
+            DBHelper.COLUMN_OPCION_PREGUNTA_ID + "=?", new String[]{String.valueOf(preguntaId)}, 
+            null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                Opcion opcion = new Opcion();
+                opcion.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_OPCION_ID)));
+                opcion.setTexto(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_OPCION_TEXTO)));
+                opcion.setEsCorrecta(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_OPCION_ES_CORRECTA)) == 1);
+                opcion.setPreguntaId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_OPCION_PREGUNTA_ID)));
+                opciones.add(opcion);
+            }
+            cursor.close();
+        }
+        db.close();
+        return opciones;
+    }
+
+}

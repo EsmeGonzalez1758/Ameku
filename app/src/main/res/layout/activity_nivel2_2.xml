@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    tools:context=".nivel2_2">
+
+    <View
+        android:id="@+id/footer_bar"
+        android:layout_width="0dp"
+        android:layout_height="65dp"
+        android:background="@drawable/gradiente_toolbar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <ScrollView
+        android:id="@+id/nivel2_part2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:background="@android:color/white"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/footer_bar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:paddingBottom="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/subtema2.1.1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:maxWidth="350dp"
+                android:text="@string/cpu"
+                android:textColor="@android:color/black"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:layout_gravity="center"
+                android:layout_marginTop="15dp"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:layout_gravity="center"
+                card_view:cardElevation="10dp"
+                card_view:cardCornerRadius="8dp">
+
+                <ImageView
+                    android:id="@+id/cpu"
+                    android:layout_width="300dp"
+                    android:layout_height="200dp"
+                    android:src="@drawable/cpu"
+                    android:contentDescription="@string/cpu"
+                    android:scaleType="centerCrop"/>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/infsub4.2.1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/inter"
+                android:lineSpacingMultiplier="1.5"
+                android:justificationMode="inter_word"
+                android:padding="25dp"
+                android:text="@string/infocpu"
+                android:textColor="@android:color/black"
+                android:textSize="15sp" />
+
+            <ViewFlipper
+                android:id="@+id/carruselComponentes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="1dp"
+                android:layout_marginBottom="16dp"
+                android:measureAllChildren="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/cuadro1"
+                    android:orientation="vertical"
+                    android:padding="25dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/inf2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/unidadcon"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"
+                        android:lineSpacingExtra="4dp"
+                        android:lineSpacingMultiplier="1.5"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="12dp" />
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        card_view:cardElevation="10dp"
+                        card_view:cardCornerRadius="8dp">
+
+                        <ImageView
+                            android:layout_width="180dp"
+                            android:layout_height="180dp"
+                            android:src="@drawable/unidadcontrol"
+                            android:contentDescription="@string/unidadcon"
+                            android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+
+                    <TextView
+                        android:id="@+id/inf3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/infounidadcon"
+                        android:textColor="@android:color/black"
+                        android:textSize="15sp"
+                        android:fontFamily="@font/inter"
+                        android:lineSpacingExtra="4dp"
+                        android:layout_marginTop="15dp"
+                        android:lineSpacingMultiplier="1.5"
+                        android:gravity="center_horizontal" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/cuadro1"
+                    android:orientation="vertical"
+                    android:padding="25dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/inf4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/unidadarit"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp"
+                        android:gravity="center"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"
+                        android:lineSpacingExtra="4dp"
+                        android:lineSpacingMultiplier="1.5"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="12dp"/>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="12dp"
+                        card_view:cardElevation="10dp"
+                        card_view:cardCornerRadius="8dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="150dp"
+                            android:src="@drawable/alu"
+                            android:contentDescription="@string/alu1"
+                            android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+
+                    <TextView
+                        android:id="@+id/inf5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/infodata"
+                        android:textColor="@android:color/black"
+                        android:textSize="15sp"
+                        android:layout_marginTop="15dp"
+                        android:fontFamily="@font/inter"
+                        android:lineSpacingExtra="4dp"
+                        android:lineSpacingMultiplier="1.5"
+                        android:gravity="center" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/cuadro1"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/inf6"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/registro"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"
+                        android:lineSpacingExtra="4dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="12dp"/>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="12dp"
+                        card_view:cardElevation="10dp"
+                        card_view:cardCornerRadius="8dp">
+
+                        <ImageView
+                            android:layout_width="150dp"
+                            android:layout_height="150dp"
+                            android:src="@drawable/registros"
+                            android:contentDescription="@string/registro"
+                            android:scaleType="centerCrop"/>
+                    </androidx.cardview.widget.CardView>
+
+                    <TextView
+                        android:id="@+id/inf7"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/inforegistro"
+                        android:textColor="@android:color/black"
+                        android:textSize="15sp"
+                        android:layout_marginTop="15dp"
+                        android:fontFamily="@font/inter"
+                        android:lineSpacingExtra="4dp"
+                        android:lineSpacingMultiplier="1.5"
+                        android:gravity="center_horizontal" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/cuadro1"
+                    android:orientation="vertical"
+                    android:padding="16dp"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:gravity="center">
+
+                    <TextView
+                        android:id="@+id/inf8"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/interconexion"
+                        android:textColor="@android:color/black"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/inter"
+                        android:lineSpacingExtra="4dp"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="12dp"/>
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="12dp"
+                        card_view:cardElevation="10dp"
+                        card_view:cardCornerRadius="8dp">
+
+                        <ImageView
+                            android:layout_width="198dp"
+                            android:layout_height="175dp"
+                            android:contentDescription="@string/interconexion"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/interconexiones" />
+                    </androidx.cardview.widget.CardView>
+
+                    <TextView
+                        android:id="@+id/inf9"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/infointerconexion"
+                        android:textColor="@android:color/black"
+                        android:textSize="15sp"
+                        android:fontFamily="@font/inter"
+                        android:lineSpacingExtra="4dp"
+                        android:lineSpacingMultiplier="1.5"
+                        android:gravity="center_horizontal" />
+                </LinearLayout>
+            </ViewFlipper>
+
+            <RadioGroup
+                android:id="@+id/indicadorComponentes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:orientation="horizontal"
+                android:padding="16dp"
+                android:layout_marginTop="-10dp"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="16dp">
+
+                <RadioButton
+                    android:id="@+id/puntoComp1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:button="@drawable/selector_punto"
+                    app:useMaterialThemeColors="false"
+                    android:checked="true"/>
+
+                <RadioButton
+                    android:id="@+id/puntoComp2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:useMaterialThemeColors="false"
+                    android:button="@drawable/selector_punto" />
+
+                <RadioButton
+                    android:id="@+id/puntoComp3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:useMaterialThemeColors="false"
+                    android:button="@drawable/selector_punto" />
+
+                <RadioButton
+                    android:id="@+id/puntoComp4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:useMaterialThemeColors="false"
+                    android:button="@drawable/selector_punto" />
+            </RadioGroup>
+
+            <TextView
+                android:id="@+id/subtema2.1.1.4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="30dp"
+                android:fontFamily="@font/inter"
+                android:maxWidth="350dp"
+                android:text="@string/funcionamiento"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                android:gravity="center"
+                android:textStyle="bold"
+                android:lineSpacingMultiplier="1.5"/>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:layout_gravity="center"
+                card_view:cardElevation="10dp"
+                card_view:cardCornerRadius="8dp"
+                card_view:cardBackgroundColor="#000000">
+
+                <ImageView
+                    android:id="@+id/funcionamiento"
+                    android:layout_width="194dp"
+                    android:layout_height="122dp"
+                    android:contentDescription="@string/alu1"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/alu" />
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/inffunc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/infofunc"
+                android:maxWidth="350dp"
+                android:textColor="@android:color/black"
+                android:textSize="15sp"
+                android:padding="15dp"
+                android:fontFamily="@font/inter"
+                android:layout_gravity="center"
+                android:lineSpacingMultiplier="1.5"/>
+
+            <Button
+                android:id="@+id/btncontinuar22"
+                style="@style/Widget.App.Button.Gradient"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:text="@string/continuar"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/boton_gradiente"
+                android:padding="20dp"
+                android:textSize="15sp"
+                android:layout_margin="16dp"
+                android:layout_marginBottom="32dp"
+                android:layout_gravity="center"
+                android:gravity="center" />
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

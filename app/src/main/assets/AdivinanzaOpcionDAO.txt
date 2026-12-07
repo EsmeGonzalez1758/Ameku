@@ -1,0 +1,52 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class AdivinanzaOpcionDAO {
+    private DBHelper dbHelper;
+
+    public AdivinanzaOpcionDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarOpcionAdivinanza(AdivinanzaOpcion opcion) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_ADIVINANZA_OPCION_ADIVINANZA_ID, opcion.getAdivinanzaId());
+        values.put(DBHelper.COLUMN_ADIVINANZA_OPCION_TEXTO, opcion.getTexto());
+        values.put(DBHelper.COLUMN_ADIVINANZA_OPCION_ES_CORRECTA, opcion.getEsCorrecta() ? 1 : 0);
+
+        long id = db.insert(DBHelper.TABLE_ADIVINANZA_OPCIONES, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<AdivinanzaOpcion> obtenerOpcionesPorAdivinanza(int adivinanzaId) {
+        List<AdivinanzaOpcion> opciones = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_ADIVINANZA_OPCIONES, null, 
+            DBHelper.COLUMN_ADIVINANZA_OPCION_ADIVINANZA_ID + "=?", new String[]{String.valueOf(adivinanzaId)}, 
+            null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                AdivinanzaOpcion opcion = new AdivinanzaOpcion();
+                opcion.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_ADIVINANZA_OPCION_ID)));
+                opcion.setAdivinanzaId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_ADIVINANZA_OPCION_ADIVINANZA_ID)));
+                opcion.setTexto(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_ADIVINANZA_OPCION_TEXTO)));
+                opcion.setEsCorrecta(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_ADIVINANZA_OPCION_ES_CORRECTA)) == 1);
+                opciones.add(opcion);
+            }
+            cursor.close();
+        }
+        db.close();
+        return opciones;
+    }
+
+}

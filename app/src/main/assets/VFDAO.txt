@@ -1,0 +1,47 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class VFDAO {
+    private DBHelper dbHelper;
+
+    public VFDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarVF(VerdaderoFalso vf) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_VF_PREGUNTA, vf.getPregunta());
+        values.put(DBHelper.COLUMN_VF_RESPUESTA, vf.getRespuesta() ? 1 : 0);
+
+        long id = db.insert(DBHelper.TABLE_VF, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<VerdaderoFalso> obtenerVF() {
+        List<VerdaderoFalso> vfList = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_VF, null, null, null, null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                VerdaderoFalso vf = new VerdaderoFalso();
+                vf.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_VF_ID)));
+                vf.setPregunta(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_VF_PREGUNTA)));
+                vf.setRespuesta(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_VF_RESPUESTA)) == 1);
+                vfList.add(vf);
+            }
+            cursor.close();
+        }
+        db.close();
+        return vfList;
+    }
+}

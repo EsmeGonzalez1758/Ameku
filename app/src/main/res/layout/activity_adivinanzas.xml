@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".adivinanzas"
+    android:fitsSystemWindows="true">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/adivina_si_te_animas"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        />
+
+        <TextView
+            android:id="@+id/textView3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="24dp"
+            android:text="@string/puedes_ganarle_al_reloj"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/textView2"/>
+
+    <LinearLayout
+        android:id="@+id/question_box"
+        android:layout_width="317dp"
+        android:layout_height="180dp"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/adivinanza"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/textView3">
+
+        <TextView
+            android:id="@+id/textView16"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:padding="16dp"
+            android:lineSpacingMultiplier="1.4"
+            android:text="@string/texto_de_adivinanza"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:maxLines="6"
+            android:ellipsize="end" />
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/buttons_grid"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginTop="25dp"
+        android:layout_marginBottom="40dp"
+        app:layout_constraintBottom_toTopOf="@id/view4"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/question_box">
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/radivinanza1"
+            android:layout_width="147dp"
+            android:layout_height="150dp"
+            android:layout_marginEnd="12dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/radivinanza1"
+            android:text="@string/respuesta1"
+            android:textColor="@color/texto_color"
+            android:textSize="13sp"
+            android:textAllCaps="false"
+            android:padding="8dp"
+            android:maxLines="4"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/radivinanza2"
+            app:layout_constraintBottom_toTopOf="@id/radivinanza3" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/radivinanza2"
+            android:layout_width="147dp"
+            android:layout_height="150dp"
+            android:layout_marginBottom="12dp"
+            android:background="@drawable/radivinanza2"
+            android:text="@string/respuesta2"
+            android:textColor="@color/texto_color"
+            android:textSize="13sp"
+            android:textAllCaps="false"
+            android:padding="8dp"
+            android:maxLines="4"
+            app:layout_constraintStart_toEndOf="@id/radivinanza1"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toTopOf="@id/radivinanza4" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/radivinanza3"
+            android:layout_width="147dp"
+            android:layout_height="150dp"
+            android:layout_marginEnd="12dp"
+            android:background="@drawable/radivinanza3"
+            android:text="@string/respuesta3"
+            android:textColor="@color/texto_color"
+            android:textSize="13sp"
+            android:textAllCaps="false"
+            android:padding="8dp"
+            android:maxLines="4"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/radivinanza1"
+            app:layout_constraintEnd_toStartOf="@id/radivinanza4"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/radivinanza4"
+            android:layout_width="147dp"
+            android:layout_height="150dp"
+            android:background="@drawable/radivinanza4"
+            android:maxLines="4"
+            android:padding="8dp"
+            android:text="@string/respuesta4"
+            android:textAllCaps="false"
+            android:textColor="@color/texto_color"
+            android:textSize="13sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/radivinanza3"
+            app:layout_constraintTop_toBottomOf="@id/radivinanza2" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:id="@+id/view4"
+        android:layout_width="0dp"
+        android:layout_height="70dp"
+        android:background="@drawable/rectangulo_inferior"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

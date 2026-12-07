@@ -1,0 +1,40 @@
+package es.proyect.ameku;
+
+// Clase que representa un usuario
+public class Usuario {
+    private int id; // ID del usuario
+    private String nombreCompleto; // Nombre completo del usuario
+    private String correo; // Correo electrónico del usuario
+    private String contrasena; // Contraseña del usuario (encriptada)
+    private String rol; // Rol del usuario (ej. alumno, profesor)
+
+    // Constructor de la clase
+    public Usuario(int id, String nombreCompleto, String correo, String contrasena, String rol) {
+        this.id = id; // Asigna el ID
+        this.nombreCompleto = nombreCompleto; // Asigna el nombre completo
+        this.correo = correo; // Asigna el correo
+        this.contrasena = contrasena; // Asigna la contraseña
+        this.rol = rol; // Asigna el rol
+    }
+
+    // Métodos getters para acceder a los atributos
+    public int getId() {
+        return id;
+    }
+
+    public String getNombreCompleto() {
+        return nombreCompleto;
+    }
+
+    public String getCorreo() {
+        return correo;
+    }
+
+    public String getContrasena() {
+        return contrasena;
+    }
+
+    public String getRol() {
+        return rol;
+    }
+}

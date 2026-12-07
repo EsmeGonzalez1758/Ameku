@@ -1,0 +1,30 @@
+package es.proyect.ameku;
+
+public class Memorama {
+    private int id;
+    private String imagen; // nombre recurso drawable
+    private int parejaId;
+    private String texto; // texto asociado (opcional)
+
+    public Memorama() {}
+
+    public Memorama(int id, String imagen, int parejaId, String texto) {
+        this.id = id;
+        this.imagen = imagen;
+        this.parejaId = parejaId;
+        this.texto = texto;
+    }
+
+    // Getters y setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public String getImagen() { return imagen; }
+    public void setImagen(String imagen) { this.imagen = imagen; }
+
+    public int getParejaId() { return parejaId; }
+    public void setParejaId(int parejaId) { this.parejaId = parejaId; }
+
+    public String getTexto() { return texto; }
+    public void setTexto(String texto) { this.texto = texto; }
+}

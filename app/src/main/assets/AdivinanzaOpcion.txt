@@ -1,0 +1,30 @@
+package es.proyect.ameku;
+
+public class AdivinanzaOpcion {
+    private int id;
+    private int adivinanzaId;
+    private String textoOpcion;
+    private boolean esCorrecta;
+
+    public AdivinanzaOpcion() {}
+
+    public AdivinanzaOpcion(int id, int adivinanzaId, String textoOpcion, boolean esCorrecta) {
+        this.id = id;
+        this.adivinanzaId = adivinanzaId;
+        this.textoOpcion = textoOpcion;
+        this.esCorrecta = esCorrecta;
+    }
+
+    // Getters y setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public int getAdivinanzaId() { return adivinanzaId; }
+    public void setAdivinanzaId(int adivinanzaId) { this.adivinanzaId = adivinanzaId; }
+
+    public String getTextoOpcion() { return textoOpcion; }
+    public void setTextoOpcion(String textoOpcion) { this.textoOpcion = textoOpcion; }
+
+    public boolean isEsCorrecta() { return esCorrecta; }
+    public void setEsCorrecta(boolean esCorrecta) { this.esCorrecta = esCorrecta; }
+}

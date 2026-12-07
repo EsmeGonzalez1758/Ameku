@@ -1,0 +1,56 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class ResultadoActividadDAO {
+    private DBHelper dbHelper;
+
+    public ResultadoActividadDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarResultado(ResultadoActividad resultado) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_USUARIO, resultado.getCorreoUsuario());
+        values.put(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_NIVEL, resultado.getNivel());
+        values.put(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_PUNTAJE, resultado.getPuntuacion());
+        values.put(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_FECHA, resultado.getFecha());
+        values.put(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_NOMBRE, resultado.getNombreActividad());
+
+        long id = db.insert(DBHelper.TABLE_RESULTADOS_ACTIVIDAD, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<ResultadoActividad> obtenerResultadosPorUsuario(String correoUsuario) {
+        List<ResultadoActividad> resultados = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_RESULTADOS_ACTIVIDAD, null, 
+            DBHelper.COLUMN_RESULTADO_ACTIVIDAD_USUARIO + "=?", new String[]{correoUsuario}, 
+            null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                ResultadoActividad resultado = new ResultadoActividad();
+                resultado.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_ID)));
+                resultado.setCorreoUsuario(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_USUARIO)));
+                resultado.setNivel(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_NIVEL)));
+                resultado.setPuntuacion(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_PUNTAJE)));
+                resultado.setFecha(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_FECHA)));
+                resultado.setNombreActividad(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_ACTIVIDAD_NOMBRE)));
+                resultados.add(resultado);
+            }
+            cursor.close();
+        }
+        db.close();
+        return resultados;
+    }
+
+}

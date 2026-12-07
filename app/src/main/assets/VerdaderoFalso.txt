@@ -1,0 +1,25 @@
+package es.proyect.ameku;
+
+public class VerdaderoFalso {
+    private int id;
+    private String pregunta;
+    private boolean respuesta;
+
+    public VerdaderoFalso() {}
+
+    public VerdaderoFalso(int id, String pregunta, boolean respuesta) {
+        this.id = id;
+        this.pregunta = pregunta;
+        this.respuesta = respuesta;
+    }
+
+    // Getters y setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public String getPregunta() { return pregunta; }
+    public void setPregunta(String pregunta) { this.pregunta = pregunta; }
+
+    public boolean isRespuesta() { return respuesta; }
+    public void setRespuesta(boolean respuesta) { this.respuesta = respuesta; }
+}

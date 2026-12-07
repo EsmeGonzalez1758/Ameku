@@ -1,0 +1,237 @@
+package es.proyect.ameku;
+
+import android.content.Context;
+import android.database.sqlite.SQLiteDatabase;
+import android.database.sqlite.SQLiteOpenHelper;
+
+public class DBHelper extends SQLiteOpenHelper {
+
+    private static final String DATABASE_NAME = "ameku.db";
+    private static final int DATABASE_VERSION = 1;
+
+    // Usuarios
+    public static final String TABLE_USUARIOS = "usuarios";
+    public static final String COLUMN_USUARIO_ID = "id";
+    public static final String COLUMN_USUARIO_NOMBRE = "nombre_completo";
+    public static final String COLUMN_USUARIO_CORREO = "correo";
+    public static final String COLUMN_USUARIO_CONTRASENA = "contrasena";
+    public static final String COLUMN_USUARIO_ROL = "rol"; // Nueva columna para el rol
+
+
+	// Nombres de las columnas para la tabla de exámenes
+    public static final String COLUMN_EXAM_ID = "id";
+    public static final String COLUMN_EXAM_NOMBRE = "nombre";
+    public static final String COLUMN_EXAM_DESCRIPCION = "descripcion";
+
+    // Definiciones de preguntas
+	public static final String TABLE_PREGUNTAS = "preguntas";
+	public static final String COLUMN_PREGUNTA_ID = "id";
+	public static final String COLUMN_PREGUNTA_TEXTO = "texto";
+	public static final String COLUMN_PREGUNTA_EXAMEN_ID = "examen_id";
+
+	public static final String TABLE_OPCIONES = "opciones";
+	public static final String COLUMN_OPCION_ID = "id";
+	public static final String COLUMN_OPCION_TEXTO = "texto";
+	public static final String COLUMN_OPCION_ES_CORRECTA = "es_correcta"; // 1 para correcta, 0 para incorrecta
+	public static final String COLUMN_OPCION_PREGUNTA_ID = "pregunta_id";
+
+    // Resultados examen
+    public static final String TABLE_RESULTADOS_EXAMEN = "resultados_examen";
+    public static final String COLUMN_RESULTADO_EXAMEN_ID = "id";
+    public static final String COLUMN_RESULTADO_EXAMEN_USUARIO = "correo_usuario";
+    public static final String COLUMN_RESULTADO_EXAMEN_NIVEL = "nivel";
+    public static final String COLUMN_RESULTADO_EXAMEN_PUNTAJE = "puntuacion";
+    public static final String COLUMN_RESULTADO_EXAMEN_FECHA = "fecha";
+    public static final String COLUMN_RESULTADO_EXAMEN_EXAMEN_ID = "examen_id";
+
+    // Actividades
+    public static final String TABLE_COMPLETAR = "completar_palabra";
+    public static final String COLUMN_COMPLETAR_ID = "id";
+    public static final String COLUMN_COMPLETAR_PALABRA_CORRECTA = "palabra_correcta";
+
+    public static final String TABLE_MEMORAMA = "memorama";
+    public static final String COLUMN_MEMORAMA_ID = "id";
+    public static final String COLUMN_MEMORAMA_IMAGEN = "imagen";
+    public static final String COLUMN_MEMORAMA_TEXTO = "texto";
+    public static final String COLUMN_MEMORAMA_PAREJA_ID = "pareja_id";
+
+    public static final String TABLE_ADIVINANZA = "adivinanza";
+    public static final String COLUMN_ADIVINANZA_ID = "id";
+    public static final String COLUMN_ADIVINANZA_TEXTO = "texto_adivinanza";
+
+    public static final String TABLE_ADIVINANZA_OPCIONES = "adivinanza_opciones";
+    public static final String COLUMN_ADIVINANZA_OPCION_ID = "id";
+    public static final String COLUMN_ADIVINANZA_OPCION_ADIVINANZA_ID = "adivinanza_id";
+    public static final String COLUMN_ADIVINANZA_OPCION_TEXTO = "texto_opcion";
+    public static final String COLUMN_ADIVINANZA_OPCION_ES_CORRECTA = "es_correcta";
+
+    public static final String TABLE_VF = "verdadero_falso";
+    public static final String COLUMN_VF_ID = "id";
+    public static final String COLUMN_VF_PREGUNTA = "pregunta";
+    public static final String COLUMN_VF_RESPUESTA = "respuesta";
+
+    public static final String TABLE_CAPTCHA = "captcha";
+    public static final String COLUMN_ACTIVIDAD_ID = "id";
+    public static final String COLUMN_ACTIVIDAD_PALABRA = "palabra";
+    public static final String COLUMN_ACTIVIDAD_IMAGEN = "imagen";
+
+    public static final String TABLE_RELACION_COLUMNAS = "relacion_columnas";
+    public static final String COLUMN_RELACION_ID = "id";
+    public static final String COLUMN_RELACION_GRUPO_ID = "grupo_id";
+    public static final String COLUMN_RELACION_IZQUIERDA = "columna_izquierda";
+    public static final String COLUMN_RELACION_DERECHA = "columna_derecha";
+
+    // Resultados actividades
+    public static final String TABLE_RESULTADOS_ACTIVIDAD = "resultados_actividad";
+    public static final String COLUMN_RESULTADO_ACTIVIDAD_ID = "id";
+    public static final String COLUMN_RESULTADO_ACTIVIDAD_USUARIO = "correo_usuario";
+    public static final String COLUMN_RESULTADO_ACTIVIDAD_NIVEL = "nivel";
+    public static final String COLUMN_RESULTADO_ACTIVIDAD_PUNTAJE = "puntuacion";
+    public static final String COLUMN_RESULTADO_ACTIVIDAD_FECHA = "fecha";
+    public static final String COLUMN_RESULTADO_ACTIVIDAD_NOMBRE = "nombre_actividad";
+
+    public DBHelper(Context context) {
+        super(context, DATABASE_NAME, null, DATABASE_VERSION);
+    }
+
+    @Override
+    public void onCreate(SQLiteDatabase db) {
+        // Crear tabla usuarios con rol
+        String createUsuarios = "CREATE TABLE " + TABLE_USUARIOS + " (" +
+                COLUMN_USUARIO_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_USUARIO_NOMBRE + " TEXT NOT NULL, " +
+                COLUMN_USUARIO_CORREO + " TEXT NOT NULL UNIQUE, " +
+                COLUMN_USUARIO_CONTRASENA + " TEXT NOT NULL, " +
+                COLUMN_USUARIO_ROL + " TEXT NOT NULL" + // Agregar el rol
+                ");";
+
+        String createExams = "CREATE TABLE IF NOT EXISTS " + TABLE_EXAMS + " (" +
+            COLUMN_EXAM_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+            COLUMN_EXAM_NOMBRE + " TEXT NOT NULL, " +
+            COLUMN_EXAM_DESCRIPCION + " TEXT" +
+            ");";
+
+    // Crear tabla de preguntas
+    	String createPreguntas = "CREATE TABLE IF NOT EXISTS " + TABLE_PREGUNTAS + " (" +
+            COLUMN_PREGUNTA_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+            COLUMN_PREGUNTA_TEXTO + " TEXT NOT NULL, " +
+            COLUMN_PREGUNTA_EXAMEN_ID + " INTEGER NOT NULL, " +
+            "FOREIGN KEY(" + COLUMN_PREGUNTA_EXAMEN_ID + ") REFERENCES " + TABLE_EXAMS + "(" + COLUMN_EXAM_ID + ")" +
+            ");";
+
+    // Crear tabla de opciones
+    	String createOpciones = "CREATE TABLE IF NOT EXISTS " + TABLE_OPCIONES + " (" +
+            COLUMN_OPCION_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+            COLUMN_OPCION_TEXTO + " TEXT NOT NULL, " +
+            COLUMN_OPCION_ES_CORRECTA + " INTEGER NOT NULL, " +
+            COLUMN_OPCION_PREGUNTA_ID + " INTEGER NOT NULL, " +
+            "FOREIGN KEY(" + COLUMN_OPCION_PREGUNTA_ID + ") REFERENCES " + TABLE_PREGUNTAS + "(" + COLUMN_PREGUNTA_ID + ")" +
+            ");";
+
+        // Resultados examen
+        String createResultadosExamen = "CREATE TABLE " + TABLE_RESULTADOS_EXAMEN + " (" +
+                COLUMN_RESULTADO_EXAMEN_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_RESULTADO_EXAMEN_USUARIO + " TEXT NOT NULL, " +
+                COLUMN_RESULTADO_EXAMEN_NIVEL + " TEXT NOT NULL, " +
+                COLUMN_RESULTADO_EXAMEN_PUNTAJE + " INTEGER NOT NULL, " +
+                COLUMN_RESULTADO_EXAMEN_FECHA + " TEXT NOT NULL, " +
+                COLUMN_RESULTADO_EXAMEN_EXAMEN_ID + " INTEGER NOT NULL, " +
+                "FOREIGN KEY(" + COLUMN_RESULTADO_EXAMEN_EXAMEN_ID + ") REFERENCES " + TABLE_EXAMS + "(" + COLUMN_EXAM_ID + ")" +
+                ");";
+
+        // Completar palabra
+        String createCompletar = "CREATE TABLE " + TABLE_COMPLETAR + " (" +
+                COLUMN_COMPLETAR_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_COMPLETAR_PALABRA_CORRECTA + " TEXT NOT NULL" +
+                ");";
+
+        // Memorama
+        String createMemorama = "CREATE TABLE " + TABLE_MEMORAMA + " (" +
+                COLUMN_MEMORAMA_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_MEMORAMA_IMAGEN + " TEXT, " +
+                COLUMN_MEMORAMA_TEXTO + " TEXT, " +
+                COLUMN_MEMORAMA_PAREJA_ID + " INTEGER NOT NULL" +
+                ");";
+
+        // Adivinanza
+        String createAdivinanza = "CREATE TABLE " + TABLE_ADIVINANZA + " (" +
+                COLUMN_ADIVINANZA_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_ADIVINANZA_TEXTO + " TEXT NOT NULL" +
+                ");";
+
+        // Opciones Adivinanza
+        String createAdivinanzaOpciones = "CREATE TABLE " + TABLE_ADIVINANZA_OPCIONES + " (" +
+                COLUMN_ADIVINANZA_OPCION_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_ADIVINANZA_OPCION_ADIVINANZA_ID + " INTEGER NOT NULL, " +
+                COLUMN_ADIVINANZA_OPCION_TEXTO + " TEXT NOT NULL, " +
+                COLUMN_ADIVINANZA_OPCION_ES_CORRECTA + " INTEGER NOT NULL, " +
+                "FOREIGN KEY(" + COLUMN_ADIVINANZA_OPCION_ADIVINANZA_ID + ") REFERENCES " + TABLE_ADIVINANZA + "(" + COLUMN_ADIVINANZA_ID + ")" +
+                ");";
+
+        // Verdadero o Falso
+        String createVF = "CREATE TABLE " + TABLE_VF + " (" +
+                COLUMN_VF_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_VF_PREGUNTA + " TEXT NOT NULL, " +
+                COLUMN_VF_RESPUESTA + " INTEGER NOT NULL" +
+                ");";
+
+        // Actividad agrupar imágenes
+        String createActividadImagenes = "CREATE TABLE " + TABLE_CAPTCHA + " (" +
+                COLUMN_ACTIVIDAD_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_ACTIVIDAD_PALABRA + " TEXT NOT NULL, " +
+                COLUMN_ACTIVIDAD_IMAGEN + " TEXT NOT NULL" +
+                ");";
+
+        // Relacion de columnas
+        String createRelacionColumnas = "CREATE TABLE " + TABLE_RELACION_COLUMNAS + " (" +
+                COLUMN_RELACION_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_RELACION_GRUPO_ID + " INTEGER NOT NULL, " +
+                COLUMN_RELACION_IZQUIERDA + " TEXT NOT NULL, " +
+                COLUMN_RELACION_DERECHA + " TEXT NOT NULL" +
+                ");";
+
+        // Resultados actividades
+        String createResultadosActividad = "CREATE TABLE " + TABLE_RESULTADOS_ACTIVIDAD + " (" +
+                COLUMN_RESULTADO_ACTIVIDAD_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, " +
+                COLUMN_RESULTADO_ACTIVIDAD_USUARIO + " TEXT NOT NULL, " +
+                COLUMN_RESULTADO_ACTIVIDAD_NIVEL + " TEXT NOT NULL, " +
+                COLUMN_RESULTADO_ACTIVIDAD_PUNTAJE + " INTEGER NOT NULL, " +
+                COLUMN_RESULTADO_ACTIVIDAD_FECHA + " TEXT NOT NULL, " +
+                COLUMN_RESULTADO_ACTIVIDAD_NOMBRE + " TEXT NOT NULL" +
+                ");";
+
+        // Ejecutar creación de tablas
+        db.execSQL(createUsuarios);
+        db.execSQL(createExams);
+        db.execSQL(createResultadosExamen);
+        db.execSQL(createCompletar);
+        db.execSQL(createMemorama);
+        db.execSQL(createAdivinanza);
+        db.execSQL(createAdivinanzaOpciones);
+        db.execSQL(createVF);
+        db.execSQL(createCaptcha);
+        db.execSQL(createRelacionColumnas);
+        db.execSQL(createResultadosActividad);
+	db.execSQL(createPreguntas);
+    	db.execSQL(createOpciones);
+
+    }
+
+     @Override
+    public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_RESULTADOS_ACTIVIDAD);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_RELACION_COLUMNAS);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_ACTIVIDAD_IMAGENES);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_VF);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_ADIVINANZA_OPCIONES);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_ADIVINANZA);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_MEMORAMA);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_COMPLETAR);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_RESULTADOS_EXAMEN);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_EXAMS);
+        db.execSQL("DROP TABLE IF EXISTS " + TABLE_USUARIOS);
+	db.execSQL("DROP TABLE IF EXISTS " + TABLE_PREGUNTAS);
+    	db.execSQL("DROP TABLE IF EXISTS " + TABLE_OPCIONES);
+        onCreate(db);
+    }
+}

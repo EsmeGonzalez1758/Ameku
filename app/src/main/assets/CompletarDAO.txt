@@ -1,0 +1,46 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class CompletarDAO {
+    private DBHelper dbHelper;
+
+    public CompletarDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarCompletar(Completar completar) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_COMPLETAR_PALABRA_CORRECTA, completar.getPalabraCorrecta());
+
+        long id = db.insert(DBHelper.TABLE_COMPLETAR, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<Completar> obtenerCompletar() {
+        List<Completar> completarList = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_COMPLETAR, null, null, null, null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                Completar completar = new Completar();
+                completar.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_COMPLETAR_ID)));
+                completar.setPalabraCorrecta(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_COMPLETAR_PALABRA_CORRECTA)));
+                completarList.add(completar);
+            }
+            cursor.close();
+        }
+        db.close();
+        return completarList;
+    }
+
+}

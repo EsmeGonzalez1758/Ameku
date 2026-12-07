@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".rcolumnas"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="@string/juega_atencion"
+            android:textColor="@android:color/black"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/textViewTimer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/puedes_ganarle_al_reloj"
+            android:textColor="#0C0C0C"
+            android:textSize="18sp"
+            android:gravity="end"
+            android:shadowColor="#80000000"
+            android:shadowDx="1.5"
+            android:shadowDy="1.5"
+            android:shadowRadius="2" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="2"
+            android:layout_marginTop="20dp"
+            android:paddingHorizontal="16dp"
+            android:gravity="center">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginEnd="8dp">
+
+                <Button
+                    android:id="@+id/columna1_1"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna1_2"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna1_3"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck"/>
+
+                <Button
+                    android:id="@+id/columna1_4"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna1_5"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna1_6"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna1_7"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna1_8"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna1_9"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck"/>
+
+                <Button
+                    android:id="@+id/columna1_10"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="8dp">
+
+                <Button
+                    android:id="@+id/columna2_1"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna2_2"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna2_3"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck"/>
+
+                <Button
+                    android:id="@+id/columna2_4"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna2_5"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna2_6"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna2_7"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna2_8"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna2_9"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+
+                <Button
+                    android:id="@+id/columna2_10"
+                    style="@style/ButtonMatch"
+                    android:background="@drawable/boton_borde_azul"
+                    android:layout_marginTop="20dp"
+                    tools:ignore="SpeakableTextPresentCheck" />
+            </LinearLayout>
+        </LinearLayout>
+        <Button
+            android:id="@+id/button_continuar"
+            android:layout_width="250dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="48dp"
+            android:text="Continuar"
+            android:textColor="@android:color/white"
+            android:backgroundTint="@color/azul"
+            app:cornerRadius="24dp"
+            android:textAllCaps="false"
+            android:textSize="20sp"/>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="40dp"
+            android:padding="0dp">
+
+            <View
+                android:id="@+id/footer_bar"
+                android:layout_width="match_parent"
+                android:layout_height="70dp"
+                android:background="@drawable/gradiente_toolbar" />
+        </FrameLayout>
+
+    </LinearLayout>
+
+</ScrollView>

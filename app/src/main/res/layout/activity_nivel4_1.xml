@@ -1,0 +1,468 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nivel4_part1"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@android:color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/temaprincipal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="@string/Nivel4"
+            android:maxWidth="300dp"
+            android:gravity="center"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:layout_marginTop="15dp"
+            android:fontFamily="@font/inter"
+            android:textStyle="bold"
+            android:padding="25dp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <TextView
+            android:id="@+id/subtema4.1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/subtema4.1"
+            android:maxWidth="350dp"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:gravity="center"
+            android:layout_marginTop="-18dp"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:textStyle="bold"
+            android:padding="25dp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:layout_gravity="center"
+            card_view:cardElevation="10dp"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardBackgroundColor="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/cpu"
+                android:layout_width="253dp"
+                android:layout_height="146dp"
+                android:contentDescription="@string/lenguaje"
+                android:scaleType="centerCrop"
+                android:src="@drawable/lenguaje" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/inf1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:maxWidth="360dp"
+            android:justificationMode="inter_word"
+            android:padding="25dp"
+            android:text="@string/informacion4_1"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <TextView
+            android:id="@+id/ventajas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:text="@string/ventajas"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:layout_marginTop="-10dp"
+            android:layout_marginStart="50dp" />
+
+        <TextView
+            android:id="@+id/infvent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:text="@string/infoven"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:layout_marginTop="-10dp"
+            android:layout_marginStart="-45dp"
+            android:padding="25dp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <TextView
+            android:id="@+id/velocidad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:lineSpacingMultiplier="1.5"
+            android:maxWidth="350dp"
+            android:text="@string/velocidad"
+            android:textStyle="bold"
+            android:layout_marginTop="15dp"
+            android:textColor="@android:color/black"
+            android:textSize="15sp" />
+
+        <androidx.cardview.widget.CardView
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:layout_gravity="center"
+            card_view:cardElevation="10dp"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardBackgroundColor="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/primer_ventaja_imagen"
+                android:layout_width="253dp"
+                android:layout_height="146dp"
+                android:src="@drawable/velocidadn4"
+                android:contentDescription="@string/lenguaje"
+                android:scaleType="centerCrop"/>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/primer_ventaja"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:justificationMode="inter_word"
+            android:padding="25dp"
+            android:text="@string/p_ventaja"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <TextView
+            android:id="@+id/control"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:lineSpacingMultiplier="1.5"
+            android:textStyle="bold"
+            android:text="@string/controln4"
+            android:textColor="@android:color/black"
+            android:textSize="15sp" />
+
+        <androidx.cardview.widget.CardView
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:layout_gravity="center"
+            card_view:cardElevation="10dp"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardBackgroundColor="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/segunda_ventaja_imagen"
+                android:layout_width="253dp"
+                android:layout_height="146dp"
+                android:src="@drawable/controln4"
+                android:contentDescription="@string/lenguaje"
+                android:scaleType="centerCrop" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/segunda_ventaja"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:justificationMode="inter_word"
+            android:padding="25dp"
+            android:text="@string/s_ventaja"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <TextView
+            android:id="@+id/tamaño"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:textStyle="bold"
+            android:text="@string/tamaño"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <androidx.cardview.widget.CardView
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:layout_gravity="center"
+            card_view:cardElevation="10dp"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardBackgroundColor="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/tercera_ventaja_imagen"
+                android:layout_width="253dp"
+                android:layout_height="146dp"
+                android:src="@drawable/tamano"
+                android:contentDescription="@string/lenguaje"
+                android:scaleType="centerCrop"/>
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/tercer_ventaja"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:justificationMode="inter_word"
+            android:padding="25dp"
+            android:text="@string/t_ventaja"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <TextView
+            android:id="@+id/aprendizaje"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:textStyle="bold"
+            android:text="@string/aprendizaje"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <androidx.cardview.widget.CardView
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:layout_gravity="center"
+            card_view:cardElevation="10dp"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardBackgroundColor="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/cuarta_ventaja_imagen"
+                android:layout_width="253dp"
+                android:layout_height="146dp"
+                android:src="@drawable/aprendizaje"
+                android:contentDescription="@string/lenguaje"
+                android:scaleType="centerCrop" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/cuarta_ventaja"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:justificationMode="inter_word"
+            android:padding="25dp"
+            android:text="@string/c_ventaja"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <TextView
+            android:id="@+id/desventajas"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:text="@string/desventajas"
+            android:textColor="@android:color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:padding="10dp"
+            android:layout_marginStart="20dp" />
+
+        <TextView
+            android:id="@+id/infdesvent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:layout_marginStart="-45dp"
+            android:text="@string/infodesv"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_margin="16dp"
+            android:layout_gravity="center"
+            card_view:cardElevation="10dp"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardBackgroundColor="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/p_desventaja_imagen"
+                android:layout_width="253dp"
+                android:layout_height="146dp"
+                android:contentDescription="@string/lenguaje"
+                android:scaleType="centerCrop"
+                android:src="@drawable/p_desventaja" />
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/primera_desventaja"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:justificationMode="inter_word"
+            android:padding="25dp"
+            android:text="@string/p_desventaja"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            card_view:cardElevation="10dp"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardBackgroundColor="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/s_desventaja_imagen"
+                android:layout_width="253dp"
+                android:layout_height="146dp"
+                android:contentDescription="@string/lenguaje"
+                android:scaleType="centerCrop"
+                android:src="@drawable/s_desventaja" />
+        </androidx.cardview.widget.CardView>
+
+
+        <TextView
+            android:id="@+id/segunda_desventaja"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:justificationMode="inter_word"
+            android:padding="25dp"
+            android:text="@string/s_desventaja"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            card_view:cardElevation="10dp"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardBackgroundColor="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/t_desventaja_imagen"
+                android:layout_width="253dp"
+                android:layout_height="146dp"
+                android:src="@drawable/t_desventaja"
+                android:contentDescription="@string/lenguaje"
+                android:scaleType="centerCrop" />
+        </androidx.cardview.widget.CardView>
+
+
+        <TextView
+            android:id="@+id/tercera_desventaja"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:justificationMode="inter_word"
+            android:padding="25dp"
+            android:text="@string/t_desventaja"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            card_view:cardElevation="10dp"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardBackgroundColor="#FFFFFF">
+
+            <ImageView
+                android:id="@+id/c_desventaja_imagen"
+                android:layout_width="253dp"
+                android:layout_height="200dp"
+                android:contentDescription="@string/lenguaje"
+                android:scaleType="centerCrop"
+                android:src="@drawable/c_desventaja" />
+        </androidx.cardview.widget.CardView>
+
+
+        <TextView
+            android:id="@+id/cuarta_desventaja"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:fontFamily="@font/inter"
+            android:maxWidth="350dp"
+            android:justificationMode="inter_word"
+            android:padding="25dp"
+            android:text="@string/c_desventaja"
+            android:textColor="@android:color/black"
+            android:textSize="15sp"
+            android:lineSpacingMultiplier="1.5"/>
+
+        <Button
+            android:id="@+id/btncontinuar_4_1"
+            style="@style/Widget.App.Button.Gradient"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="@string/continuar"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/boton_gradiente"
+            android:padding="20dp"
+            android:textSize="15sp"
+            android:layout_margin="16dp"
+            android:layout_gravity="center"
+            android:gravity="center" />
+
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp">
+            <View
+                android:id="@+id/footer_bar"
+                android:layout_width="match_parent"
+                android:layout_height="65dp"
+                android:background="@drawable/gradiente_toolbar" />
+        </FrameLayout>
+    </LinearLayout>
+</ScrollView>
+

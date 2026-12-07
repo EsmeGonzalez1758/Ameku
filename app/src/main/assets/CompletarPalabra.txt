@@ -1,0 +1,21 @@
+package es.proyect.ameku;
+
+public class CompletarPalabra {
+    private int id;
+    private String palabraCorrecta;
+
+    public CompletarPalabra() {}
+
+    public CompletarPalabra(int id, String palabraCorrecta) {
+        this.id = id;
+        this.palabraCorrecta = palabraCorrecta;
+    }
+
+    // Getters y setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public String getPalabraCorrecta() { return palabraCorrecta; }
+    public void setPalabraCorrecta(String palabraCorrecta) { this.palabraCorrecta = palabraCorrecta; }
+}
+

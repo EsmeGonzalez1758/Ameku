@@ -1,0 +1,585 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white">
+
+    <ScrollView
+        android:id="@+id/nivel1_part2"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/footer_bar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="25dp">
+
+            <TextView
+            android:id="@+id/modelos"
+            android:layout_width="345dp"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/inter"
+            android:gravity="center"
+            android:lineSpacingMultiplier="1.5"
+            android:maxWidth="350dp"
+            android:text="@string/subtema1.2"
+            android:textColor="@android:color/black"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/clasicas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:maxWidth="350dp"
+                android:text="@string/subtema1.2.1"
+                android:layout_marginStart="35dp"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="304dp"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:layout_gravity="center"
+                app:cardElevation="10dp"
+                app:cardCornerRadius="8dp">
+
+                <ImageView
+                    android:id="@+id/introduccionModelos"
+                    android:layout_width="304dp"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:contentDescription="@string/neumann"
+                    android:src="@drawable/introduccion_modelos" />
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/inf"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:justificationMode="inter_word"
+                android:lineSpacingExtra="4dp"
+                android:lineSpacingMultiplier="1.5"
+                android:maxWidth="350dp"
+                android:padding="25sp"
+                android:text="@string/info40niv1"
+                android:textColor="@android:color/black"
+                android:textSize="15sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <ViewFlipper
+                    android:id="@+id/carruselInfoAdicional"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="-15dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:layout_marginBottom="16dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/cuadro1"
+                        android:layout_gravity="center">
+
+                        <TextView
+                            android:id="@+id/neumann"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter"
+                            android:maxWidth="350dp"
+                            android:layout_marginTop="15dp"
+                            android:text="@string/neumann"
+                            android:textColor="@android:color/black"
+                            android:textSize="18sp"
+                            android:layout_marginStart="35dp"
+                            android:lineSpacingMultiplier="1.5"
+                            android:textStyle="bold"
+                            android:gravity="center" />
+
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="257dp"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="16dp"
+                            android:layout_gravity="center"
+                            app:cardElevation="10dp"
+                            app:cardCornerRadius="8dp">
+
+                            <ImageView
+                                android:id="@+id/imagen1"
+                                android:layout_width="257dp"
+                                android:layout_height="176dp"
+                                android:layout_gravity="center"
+                                android:adjustViewBounds="true"
+                                android:contentDescription="@string/neumann"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/arquitecturaneumann" />
+                        </androidx.cardview.widget.CardView>
+
+                        <TextView
+                            android:id="@+id/clasicainfo1"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter"
+                            android:justificationMode="inter_word"
+                            android:lineSpacingExtra="4dp"
+                            android:lineSpacingMultiplier="1.5"
+                            android:maxWidth="350dp"
+                            android:text="@string/info41niv1"
+                            android:textColor="@android:color/black"
+                            android:textSize="15sp"
+                            android:padding="25sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="25dp"
+                        android:layout_marginTop="16dp"
+                        android:layout_marginBottom="16dp"
+                        android:layout_marginStart="16dp"
+                        android:layout_marginEnd="16dp"
+                        android:background="@drawable/cuadro1"
+                        android:layout_gravity="center">
+
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="304dp"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="16dp"
+                            android:layout_gravity="center"
+                            app:cardElevation="10dp"
+                            app:cardCornerRadius="8dp">
+
+                            <ImageView
+                                android:id="@+id/imagen2"
+                                android:layout_width="304dp"
+                                android:layout_height="wrap_content"
+                                android:adjustViewBounds="true"
+                                android:layout_gravity="center"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/unidad_datos"
+                                android:contentDescription="@string/neumann"/>
+                        </androidx.cardview.widget.CardView>
+
+
+                        <TextView
+                            android:id="@+id/clasicainfo2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter"
+                            android:justificationMode="inter_word"
+                            android:lineSpacingExtra="4dp"
+                            android:lineSpacingMultiplier="1.5"
+                            android:maxWidth="350dp"
+                            android:text="@string/info42niv1"
+                            android:textColor="@android:color/black"
+                            android:textSize="15sp"
+                            android:padding="25sp"/>
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="25dp"
+                        android:layout_margin="16dp"
+                        android:background="@drawable/cuadro1"
+                        android:layout_gravity="center">
+
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="304dp"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="16dp"
+                            android:layout_gravity="center"
+                            app:cardElevation="10dp"
+                            app:cardCornerRadius="8dp">
+
+                            <ImageView
+                                android:id="@+id/imagen3"
+                                android:layout_width="304dp"
+                                android:layout_height="wrap_content"
+                                android:adjustViewBounds="true"
+                                android:layout_gravity="center"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/limitaciones"
+                                android:contentDescription="@string/neumann"/>
+                        </androidx.cardview.widget.CardView>
+
+                        <TextView
+                            android:id="@+id/harvardinfo"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter"
+                            android:lineSpacingMultiplier="1.5"
+                            android:text="@string/info43niv1"
+                            android:textColor="@android:color/black"
+                            android:textSize="15sp"
+                            android:padding="25dp"
+                            android:justificationMode="inter_word" />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="25dp"
+                        android:layout_margin="16dp"
+                        android:background="@drawable/cuadro1"
+                        android:layout_gravity="center">
+
+                        <TextView
+                            android:id="@+id/harvard"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="@font/inter"
+                            android:maxWidth="350dp"
+                            android:text="@string/harvard"
+                            android:textColor="@android:color/black"
+                            android:textSize="18sp"
+                            android:textStyle="bold" />
+
+                        <androidx.cardview.widget.CardView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_margin="16dp"
+                            android:layout_gravity="center"
+                            app:cardElevation="10dp"
+                            app:cardCornerRadius="8dp">
+
+                            <ImageView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:src="@drawable/arquitectura_harvad"
+                                android:adjustViewBounds="true"
+                                android:maxWidth="300dp" />
+                        </androidx.cardview.widget.CardView>
+
+                        <TextView
+                            android:id="@+id/inf2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:fontFamily="@font/inter"
+                            android:justificationMode="inter_word"
+                            android:lineSpacingExtra="4dp"
+                            android:lineSpacingMultiplier="1.5"
+                            android:maxWidth="350dp"
+                            android:padding="25sp"
+                            android:text="@string/introduccion_arquitecturaH"
+                            android:textColor="@android:color/black"
+                            android:textSize="15sp" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="25dp"
+                        android:layout_margin="16dp"
+                        android:background="@drawable/cuadro1"
+                        android:layout_gravity="center">
+
+                        <TextView
+                            android:id="@+id/clasicainfo4"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter"
+                            android:justificationMode="inter_word"
+                            android:lineSpacingExtra="4dp"
+                            android:lineSpacingMultiplier="1.5"
+                            android:maxWidth="350dp"
+                            android:text="@string/una_memoria_contiene"
+                            android:textColor="@android:color/black"
+                            android:textSize="15sp"
+                            android:padding="25sp"/>
+                    </LinearLayout>
+                </ViewFlipper>
+
+                <RadioGroup
+                    android:id="@+id/indicadorInfoAdicional"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:orientation="horizontal"
+                    android:layout_marginStart="15dp">
+
+                    <RadioButton
+                        android:id="@+id/puntoInfo1"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:button="@drawable/selector_punto"
+                        app:useMaterialThemeColors="false"
+                        android:checked="true"/>
+
+                    <RadioButton
+                        android:id="@+id/puntoInfo2"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:useMaterialThemeColors="false"
+                        android:button="@drawable/selector_punto" />
+
+                    <RadioButton
+                        android:id="@+id/puntoInfo3"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:useMaterialThemeColors="false"
+                        android:button="@drawable/selector_punto" />
+
+                    <RadioButton
+                        android:id="@+id/puntoInfo4"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:useMaterialThemeColors="false"
+                        android:button="@drawable/selector_punto" />
+
+                    <RadioButton
+                        android:id="@+id/puntoInfo5"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:useMaterialThemeColors="false"
+                        android:button="@drawable/selector_punto" />
+                </RadioGroup>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/segmentadas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:maxWidth="350dp"
+                android:text="@string/segmentadas"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="15dp"
+                android:layout_marginStart="30dp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:layout_gravity="center"
+                app:cardElevation="10dp"
+                app:cardCornerRadius="8dp">
+
+                <ImageView
+                    android:layout_width="304dp"
+                    android:layout_height="wrap_content"
+                    android:adjustViewBounds="true"
+                    android:layout_gravity="center"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/info_segmentadas" />
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/inf3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/info48niv1"
+                android:textColor="@android:color/black"
+                android:textSize="15sp"
+                android:justificationMode="inter_word"
+                android:lineSpacingMultiplier="1.5"
+                android:padding="25dp"
+                android:fontFamily="@font/inter"
+                android:lineSpacingExtra="4dp" />
+
+            <TextView
+                android:id="@+id/inf4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/info49niv1"
+                android:textColor="@android:color/black"
+                android:textSize="15sp"
+                android:fontFamily="@font/inter"
+                android:layout_marginTop="-30dp"
+                android:justificationMode="inter_word"
+                android:lineSpacingExtra="4dp"
+                android:lineSpacingMultiplier="1.5"
+                android:padding="25dp" />
+
+            <androidx.cardview.widget.CardView
+                xmlns:card_view="http://schemas.android.com/apk/res-auto"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="16dp"
+                android:layout_gravity="center"
+                card_view:cardElevation="10dp"
+                card_view:cardCornerRadius="8dp"
+                card_view:cardBackgroundColor="#000000">
+
+                <ImageView
+                    android:id="@+id/imagen4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="150dp"
+                    android:src="@drawable/segmentacion"
+                    android:contentDescription="@string/segmentacion"
+                    android:scaleType="centerCrop"/>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/ventajas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:maxWidth="350dp"
+                android:text="@string/ventajas"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="15dp"
+                android:layout_marginStart="30dp" />
+
+            <TextView
+                android:id="@+id/clasicainfo6"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:justificationMode="inter_word"
+                android:lineSpacingExtra="4dp"
+                android:lineSpacingMultiplier="1.5"
+                android:text="@string/ventajas_tema1_2"
+                android:textColor="@android:color/black"
+                android:textSize="15sp"
+                android:padding="25sp"/>
+
+            <TextView
+                android:id="@+id/desventajas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:maxWidth="350dp"
+                android:text="@string/desventajas"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="-5dp"
+                android:layout_marginStart="30dp" />
+
+            <TextView
+                android:id="@+id/clasicainfo6_3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:justificationMode="inter_word"
+                android:lineSpacingExtra="4dp"
+                android:lineSpacingMultiplier="1.5"
+                android:text="@string/desventajas_tema1_2"
+                android:textColor="@android:color/black"
+                android:textSize="15sp"
+                android:padding="25sp"/>
+
+            <TextView
+                android:id="@+id/multi"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:maxWidth="350dp"
+                android:text="@string/multi"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginStart="30dp" />
+
+            <TextView
+                android:id="@+id/inf8"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:justificationMode="inter_word"
+                android:lineSpacingExtra="4dp"
+                android:lineSpacingMultiplier="1.5"
+                android:maxWidth="350dp"
+                android:text="@string/info54niv1"
+                android:textColor="@android:color/black"
+                android:textSize="15sp"
+                android:padding="25dp" />
+
+            <TextView
+                android:id="@+id/inf10"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:fontFamily="@font/inter"
+                android:lineSpacingMultiplier="1.5"
+                android:maxWidth="350dp"
+                android:layout_marginTop="-15dp"
+                android:padding="25dp"
+                android:text="@string/info55niv1"
+                android:textColor="@android:color/black"
+                android:textSize="15sp"
+                android:justificationMode="inter_word" />
+
+            <TextView
+                android:id="@+id/cuanticas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:maxWidth="350dp"
+                android:text="@string/cuanticas"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginStart="30dp" />
+
+            <TextView
+                android:id="@+id/Cuanticas"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:justificationMode="inter_word"
+                android:lineSpacingExtra="4dp"
+                android:lineSpacingMultiplier="1.5"
+                android:maxWidth="350dp"
+                android:text="@string/info58niv1"
+                android:textColor="@android:color/black"
+                android:textSize="15sp"
+                android:padding="25sp"/>
+
+            <Button
+                android:id="@+id/btncontinuar_1_2"
+                style="@style/Widget.App.Button.Gradient"
+                android:layout_width="150dp"
+                android:layout_height="wrap_content"
+                android:text="@string/continuar"
+                android:textColor="#FFFFFF"
+                android:background="@drawable/boton_gradiente"
+                android:padding="20dp"
+                android:textSize="15sp"
+                android:layout_margin="16dp"
+                android:layout_gravity="center"
+                android:gravity="center" />
+        </LinearLayout>
+    </ScrollView>
+
+    <View
+        android:id="@+id/footer_bar"
+        android:layout_width="0dp"
+        android:layout_height="65dp"
+        android:background="@drawable/gradiente_toolbar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,23 @@
+public class Pregunta {
+    private int id;
+    private String texto;
+    private int examenId;
+
+    public Pregunta(int id, String texto, int examenId) {
+        this.id = id;
+        this.texto = texto;
+        this.examenId = examenId;
+    }
+
+    public int getId() {
+        return id;
+    }
+
+    public String getTexto() {
+        return texto;
+    }
+
+    public int getExamenId() {
+        return examenId;
+    }
+}

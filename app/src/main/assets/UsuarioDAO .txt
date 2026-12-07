@@ -1,0 +1,51 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class UsuarioDAO {
+    private DBHelper dbHelper;
+
+    public UsuarioDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarUsuario(Usuario usuario) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_USUARIO_NOMBRE, usuario.getNombreCompleto());
+        values.put(DBHelper.COLUMN_USUARIO_CORREO, usuario.getCorreo());
+        values.put(DBHelper.COLUMN_USUARIO_CONTRASENA, usuario.getContrasena());
+        values.put(DBHelper.COLUMN_USUARIO_ROL, usuario.getRol());
+
+        long id = db.insert(DBHelper.TABLE_USUARIOS, null, values);
+        db.close();
+        return id;
+    }
+
+    public Usuario obtenerUsuarioPorCorreo(String correo) {
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_USUARIOS, null, 
+            DBHelper.COLUMN_USUARIO_CORREO + "=?", new String[]{correo}, 
+            null, null, null);
+
+        if (cursor != null && cursor.moveToFirst()) {
+            Usuario usuario = new Usuario();
+            usuario.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_USUARIO_ID)));
+            usuario.setNombreCompleto(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_USUARIO_NOMBRE)));
+            usuario.setCorreo(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_USUARIO_CORREO)));
+            usuario.setContrasena(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_USUARIO_CONTRASENA)));
+            usuario.setRol(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_USUARIO_ROL)));
+            cursor.close();
+            db.close();
+            return usuario;
+        }
+        return null;
+    }
+}
+

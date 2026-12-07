@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".memorama"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+        <TextView
+            android:id="@+id/textViewTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:gravity="center"
+            android:text="@string/pon_a_prueba_tu_atenci_n_encuentra_la_combinaci_n"
+            android:textColor="@android:color/black"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textViewTimer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/puedes_ganarle_al_reloj"
+            android:textColor="@android:color/black"
+            android:textSize="18sp" />
+
+        <ImageView
+            android:id="@+id/imageViewEyes"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="16dp"
+            android:contentDescription="@string/emoticon_ojos"
+            android:src="@drawable/ojos"
+            tools:src="@tools:sample/avatars" />
+
+        <GridLayout
+            android:id="@+id/grid_memorama"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:columnCount="2"
+            android:rowCount="4"
+            android:padding="8dp">
+
+            <ImageView
+                style="@style/MemoCardStyle"
+                android:src="@drawable/memoria" />
+            <ImageView
+                style="@style/MemoCardStyle"
+                android:src="@drawable/memoria" />
+
+            <ImageView
+                style="@style/MemoCardStyle"
+                android:src="@drawable/memoria" />
+            <ImageView
+                style="@style/MemoCardStyle"
+                android:src="@drawable/memoria" />
+
+            <ImageView
+                style="@style/MemoCardStyle"
+                android:src="@drawable/memoria" />
+            <ImageView
+                style="@style/MemoCardStyle"
+                android:src="@drawable/memoria" />
+
+            <ImageView
+                style="@style/MemoCardStyle"
+                android:src="@drawable/memoria" />
+            <ImageView
+                style="@style/MemoCardStyle"
+                android:src="@drawable/memoria" />
+        </GridLayout>
+
+        <View
+            android:id="@+id/footer_bar"
+            android:layout_width="match_parent"
+            android:layout_height="65dp"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/gradiente_toolbar" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,731 @@
+<resources>
+    <string name="amek">AMEK</string>
+    <string name="ame">AME</string>
+    <string name="logo">logo</string>
+    <string name="app_name">AMEKU</string>
+    <string name="flecha">icono de flecha</string>
+    <string name="foto_perfil">foto de perfil</string>
+    <string name="nombre">Nombre</string>
+    <string name="nombre_completo">Atzin Yeredy García Báez</string>
+    <string name="correo">Correo</string>
+    <string name="correo_completo">atzinyeredy@gmail.com</string>
+    <string name="cerrar">Cerrar Sesion</string>
+    <string name="iconoce">icono de cerrar sesion</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="prompt_email">Email</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in or register</string>
+    <string name="action_sign_in_short">Sign in</string>
+    <string name="welcome">"Welcome !"</string>
+    <string name="invalid_username">Not a valid username</string>
+    <string name="invalid_password">Password must be >5 characters</string>
+    <string name="login_failed">"Login failed"</string>
+    <string name="correo_electronico">Ingresa tu correo electronico</string>
+    <string name="contrase_a">Ingresa tu contraseña</string>
+    <string name="iniciar_sesi_n">Iniciar sesión</string>
+    <string name="a_n_no_tienes_cuenta">¿Aún no tienes cuenta?</string>
+    <string name="registrarme">REGISTRARME</string>
+    <string name="icono_usuario">icono usuario</string>
+    <string name="adivina_si_te_animas">¡Adivina si te animas!</string>
+    <string name="puedes_ganarle_al_reloj">¿Puedes ganarle al reloj? %s</string>
+    <string name="tiempo">10:00</string>
+    <string name="menu">menu</string>
+    <string name="frase_incompleta_t_la_interpretas">Frase incompleta, tú la interpretas</string>
+    <string name="frase_incompleta_t_la_ninterpretas">Frase incompleta, tú la \ninterpretas</string>
+    <string name="botonsiguiente_fichas">botonsig</string>
+    <string name="juega_atencion">Juega con atención y haz la \nconexión</string>
+    <string name="descripcióntema_fichas">Descripción de tema, descripción de tema, descripción de tema, descripción de tema, descripción de tema, descripción de tema</string>
+    <string name="ilustraci_ntema">ilustracióntema</string>
+    <string name="fichas_de_repaso">Fichas de repaso</string>
+    <string name="tema_ficha">Tema</string>
+    <string name="completa_las_frases_ncorrectamente_en_el_menor_ntiempo_posible">Completa las frases Juega con atención y haz la conexión correctamente en el menor \ntiempo posible</string>
+    <string name="parte1">definición</string>
+    <string name="linea">respuesta</string>
+    <string name="parte3">definición definición definición definición</string>
+    <string name="laptop">laptop</string>
+    <string name="continuar">Continuar</string>
+    <string name="prueba_de_nconocimiento">Prueba de conocimiento</string>
+    <string name="contador1">contador</string>
+    <string name="pregunta_pregunta_pregunta_npregunta_pregunta_pregunta_npregunta_pregunta_pregunta_npregunta_pregunta_pregunta">Pregunta, pregunta pregunta \npregunta, pregunta, pregunta \npregunta, pregunta pregunta \npregunta, pregunta pregunta</string>
+    <string name="confirmar">Confirmar</string>
+    <string name="nuevo_usuario">nuevo_usuario</string>
+    <string name="hint">Nombre completo</string>
+    <string name="hint3">Crear contraseña</string>
+    <string name="hint4">Confirmar contraseña</string>
+    <string name="num">#</string>
+    <string name="felicidades_estos_son_ntus_resultados_nobtenidos">Felicidades estos son \ntus resultados \nobtenidos:</string>
+    <string name="resultados">resultados</string>
+    <string name="resultados_decorcion">resultados_decorcion</string>
+    <string name="Nivel1">Introducción</string>
+    <string name="subtema1.1">Historia y evolución de las arquitecturas </string>
+    <string name="info1niv1">El ENIAC (Electronic Numerical Integrator And Computer), diseñado y construido bajo la supervisión de John Mauchly y John Presper Eckert, fue el primer computador electrónico de propósito general el mundo.\n
+    Mauchly y Eckert propusieron construir un computador de propósito general usando tubos de vacío.
+    </string>
+    <string name="info2niv1">El ENIAC era una máquina decimal y no binaria. Su memoria consistía en veinte acumuladores.
+    Su primera misión fue realizar una serie de cálculos complejos que se usaron para ayudar a determinar la viabilidad de la bomba de hidrógeno. En 1946 fue el comienzo de la nueva era de los computadores electrónicos.\n
+    </string>
+    <string name="info3niv1">En 1946 Von Neumann y sus colegas empezaron el diseño de un nuevo computador de programa-almacenado, que llamaron IAS.	</string>
+    <string name="info4niv1">Esta consta de:\n
+    ❖Una memoria principal que almacena tanto datos como instrucciones.\n
+    ❖Una unidad aritmético-lógica (ALU) capaz de hacer operaciones con datos binarios.\n
+    ❖Una unidad de control que interpreta las instrucciones en memoria y provoca su ejecución.\n
+    ❖Un equipo de entrada salida (E/S) dirigido por la unidad de control.
+    </string>
+    <string name="info5niv1">La propuesta apareció en la posición de Von Neumann, la cual resulta pertinente destacar en este momento [VONM45].</string>
+
+    <string name="info12niv1">La memoria de IAS consiste en 1000 posiciones de almacenamiento, llamadas palabras, de cuarenta dígitos binarios (bits) cada una. Tanto los datos como las instrucciones se almacenan ahí. Cada número s representa con u1 bit de signo y 39 bits de valor. Una palabra puede contener también dos instrucciones de veinte bits, donde cada instrucción consiste en un código de operación de 8 bits (codop) que especifica la operación que se va a realizar y una dirección de doce bits que indica una de las palabras de la memoria (numeradas de 0 a 999).</string>
+    <string name="info13niv1">La unidad de control dirige el IAS captando instrucciones de la memoria y ejecutando una a una. Esta unidad de control como la ALU contienen posiciones de almacenamiento, llamadas registros, definidos como:</string>
+    <string name="registrotemporal">Registro Temporal de Memoria (MBR, Memory Buffer Register)</string>
+    <string name="info14niv1">Contiene una palabra que debe de ser almacenada en la memoria, o es usado para recibir una palabra de la memoria.</string>
+    <string name="registrodireccion">Registro de Dirección de Memoria (MAR, Memory Address Register)</string>
+    <string name="info15niv1">Especifica la dirección en meoria de la palabra que va a ser escrita o leída en MBR.</string>
+    <string name="registroinstruccion">Registro de la Instrucción (IR, Instruction Register)</string>
+    <string name="info16niv1">Contiene los ocho bits del código de operaciones de la instrucción que se va a ejecutar.</string>
+    <string name="registrotem">Registro Temporal de Instrucción (IBR, Instruction Buffer Register)</string>
+    <string name="info17niv1">Almacena temporalmente la instrucción contenida en la parte derecha de una palabra en memoria.</string>
+    <string name="contador">Contador de Programa (PC, Program Counter)</string>
+    <string name="info18niv1">Contiene la dirección de la próxima pareja de instrucciones que van a ser captadas de la memoria.</string>
+    <string name="acumulador">Acumulador (AC) y Multiplicador cociente (MQ, Multiplier Quotient)</string>
+    <string name="info19niv1">Se emplean para almacenar operandos y resultados de operaciones de la ALU temporalmente.</string>
+    <string name="info20niv1">El AIS opera ejecutando repetidamente un ciclo instrucción el cual consta de dos subciclos. Durante el ciclo de captación, el codop de la siguiente instrucción es cargado en el IR y la parte que contiene la dirección es almacenada en el MAR. Esta instrucción puede ser captada desde el IBR, o puede ser obtenida de la memoria cargando una palabra en el MBR, y luego en IBR, IR y MAR.\n
+    Una vez que el codop está en el IR, se lleva a cabo el ciclo de ejecución.</string>
+
+    <string name="info21niv1">El computador IAS tiene un total de 21 instrucciones. Estas se pueden agrupar de la siguiente manera:</string>
+    <string name="transferencia">Transferencia de datos</string>
+    <string name="info22niv1">Transferir datos entre la memora y los registros de la ALU o entre dos registros.</string>
+    <string name="saltos">Saltos incondicionales</string>
+    <string name="info23niv1">Normalmente la unidad de control ejecuta instrucciones secuencialmente en la memoria. Las instrucciones de salto pueden cambiar esta secuencialidad. Esto facilita las operaciones repetitivas.</string>
+    <string name="aritmetica">Aritmética</string>
+    <string name="info24niv1">Operaciones realizadas por la ALU.</string>
+    <string name="modificacion">Modificación de las direcciones</string>
+    <string name="info25niv1">Permite que la ALU haga operaciones con las direcciones y las inserte en instrucciones almacenadas en memoria. </string>
+    <string name="info26niv1">En 1947 Eckert y Mauchly formaron la Eckert-Mauchly Computer Corporation para fabricar computadores con fines comerciales. Su primera máquina de éxito fue el UNIVAC I (Universal Automatic Computer) que fue empleada en 1950.</string>
+    <string name="info26.1niv1">La división UNIVAC comenzó también el desarrollo de la serie de computadores 1100, que fue el producto principal. El primer modelo, el UNIVAC 1103, estaban diseñados principalmente para aplicaciones científicas que implicaban cálculos largos y complejos.</string>
+    <string name="info26.2niv1">IBM, es el principal fabricante de equipos de procesamiento con tarjetas perforadas, saco su primer computador con programas almacenados electrónicamente, el 701, en 1953. El 701 fue diseñado principalmente para aplicaciones científicas [BASH81]. En 1955 IBM presento los productos 702, que tenía características de hardware que lo hacían adecuado para aplicaciones de gestión.</string>
+    <string name="segunda">SEGUNDA GENERACIÓN:\nLOS TRANSISTORES.</string>
+    <string name="segundageneracion1">El primer cambio importante en los computadores electrónicos vino con la sustitución de los tubos de vacío por transistores.</string>
+    <string name="segundageneracion2">Mientras que un tubo de vacío requiere cables, placas de metal, una capsula de cristal y vacío, el transistor es un dispositivo de estado sólido, hecho de silicio.</string>
+    <string name="segundageneracion3"> El transistor fue inventado en los Laboratorios Bell en 1947.</string>
+    <string name="segundageneracion4">En la segunda generación se indujeron unidades logicas y aritméticas y unidades de control más complejas, el uso de lenguajes de programación de alto nivel y se proporcionó un software del sistema con el computador.</string>
+    <string name="segundageneracion5">Digital Equipment Corporation (DEC) fue fundada en 1957 y en este año saco su primer computador, el PDP-1, además del desarrollo de los minicomputadores.</string>
+    <string name="tercera">TERCERA GENERACIÓN: LOS CIRCUITOS INTEGRADOS.</string>
+    <string name="info31niv1">A principios de los 60, los equipos electrónicos estaban compuestos en su mayoría por componentes discretos como lo son transistores, resistencias, capacidades, etc. </string>
+    <string name="info32niv1">Los primeros computadores de la segunda generación contenían alrededor de 10000 transistores.</string>
+    <string name="info34niv1">◉ Almacén de datos: Proporcionado por las celdas de memoria.\n
+        ◉ Procesamiento de datos: Proporcionado por las puertas.\n
+        ◉ Transferencia de datos: Los caminos entre componentes se usan para llevar datos de memoria a memoria y de memoria, a treves de las puertas, a memoria.\n
+        ◉Control: Los caminos entre componentes pueden llevar las señales de control.</string>
+    <string name="info35niv1">A los primeros circuitos integrados se les llama de pequeña escala de integración (SSI, Small-Scale Integration).</string>
+    <string name="info36niv1">En 1964 IBM anuncio el Sistema/360, una nueva familia de productos de computadores. Las características de la familia son: </string>
+    <string name="info37niv1">☆ Conjunto de instrucciones similar o idéntico: Es decir, el computador más bajo de la familia tiene un conjunto de instrucciones que es un subconjunto del computador más alto de la familia.\n
+    ☆ Sistemas operativos similares o idénticos: En algunos casos, se añaden características complementarias a los miembros más altos.\n
+    ☆ Velocidad creciente: La velocidad aumenta conforme los miembros.\n
+    ☆ Número creciente de puertos de E/S: Conforme se va desde lo más bajo a lo más alto de la familia.\n
+    ☆ Tamaño de memoria creciente: Se va de lo más bajo a lo más alto de la familia. </string>
+    <string name="ultimas">ÚLTIMAS GENERACIONES</string>
+    <string name="memoriasemi">Memoria semiconductora</string>
+    <string name="info38.1niv1">En los 50 y 60, la mayoría de las memorias se hacían con pequeños anillos de material ferromagnético, de un dieciseisavo de pulgada de diámetro. Los anillos se insertaban en mallas de cables finos engarzados en pequeños marcos. Se magnetizaba en un sentido el anillo (llamado núcleo) y representaba 1; magnetizado en el otro sentido, representaba 0.</string>
+    <string name="info38.2niv1">En 1970, Fairchild produjo la primera memoria semiconductora con relativa capacidad. Este chip podía tener 256 bits de memoria. Tardaba 70 mil millonésimas de segundos en leer 1 bit.</string>
+    <string name="info38.3niv1">A partir de este año, la memoria semiconductora ha tenido 8 generaciones: 1K, 4K, 16K, 64K, 256K, 1M, 4M, 16M, 64M, 256M y ahora una giga bit en un solo chip (1K= 2^10, 1M =2^20, 1G=2^30).</string>
+    <string name="micro">Microprocesadores</string>
+    <string name="info39.1niv1">En 1971 Intel desarrolló su 4004, el cual fue el primer chip para construir un procesador. Este podría sumar 2 números de 4 bits y multiplicar solo con sumas sucesivas.</string>
+    <string name="info39.2niv1">La evolución fue los microprocesadores fue la introducción en 1972 del Intel 8008. Este microprocesador de ocho bits era casi dos veces más complejo que el 4004.</string>
+    <string name="subtema1.2">Modelos y arquitecturas de cómputo </string>
+    <string name="subtema1.2.1">Clásicas</string>
+    <string name="info40niv1">Esta arquitectura fue desarrollada en las primeras computadoras electromecánicas y de tubos vacíos. Se clasifican en dos tipos las cuales son:</string>
+    <string name="neumann">Arquitectura de von Neumann</string>
+    <string name="info41niv1">En la arquitectura de Von Neumann tiene la unidad central de proceso (CPU) conectada a una memoria principal única (en la mayoría de los casos sólo RAM) donde se guardan las instrucciones del programa y los datos. A esta memoria accede a través de un sistema de buses únicos como lo son control, direcciones y datos.</string>
+    <string name="info42niv1">El tamaño de la unidad de datos o instrucciones es establecido por el ancho del bus que comunica la memoria con la CPU. </string>
+    <string name="info43niv1">Algunas de las limitaciones que tiene son:\n
+    ✤	La limitación hace que el microprocesador realice varios accesos a la memoria para busca las instrucciones complejas.\n
+    ✤	No deja acceder simultáneamente a unos y otras operaciones e instrucciones.</string>
+    <string name="harvard">Arquitectura Harvard</string>
+    <string name="info44niv1">En la arquitectura de Von Neumann tiene la unidad central de proceso (CPU) conectada a una memoria principal única (en la mayoría de los casos sólo RAM) donde se guardan las instrucciones del programa y los datos. A esta memoria accede a través de un sistema de buses únicos como lo son control, direcciones y datos.</string>
+    <string name="info45niv1">Una memoria contiene las instrucciones del programa (Memoria de Programa), y  la otra almacena los datos (Memoria de Datos). Dado a que ambos buses son independientes tienen la funcionalidad de accedes de forma simultánea a la memoria de datos y a las instrucciones.</string>
+    <string name="info46niv1">Las ventajas de esta arquitectura son:\n
+     ✧ Puede ser optimizado para que las instrucciones ocupen una sola posición de memoria del programa y tener mayor velocidad.</string>
+    <string name="info47niv1">Las desventajas son:\n
+    ✧ El bus de datos se convierte en un cuello de botella obligando que todos los accesos sean secuenciales.\n
+    ✧ Limita las acciones que se pueden realizar al mismo tiempo. </string>
+    <string name="segmentadas">Segmentadas</string>
+    <string name="info48niv1">Es considerada como la ejecución de múltiples instrucciones, de igual manera es la clave utilizada para optimizar el trabajo de la CPU. La segmentación cuenta con etapas las cuales están conectadas, cada una a la siguiente lo cual hace que las instrucciones entren de un extremo y son procesadas a través de las etapas hasta que salen por el otro extremo.</string>
+    <string name="info49niv1">La segmentación reduce el tiempo de ejecución medio por instrucción. Esto se puede obtener disminuyendo el número de ciclos de reloj por instrucción. </string>
+    <string name="info50niv1">Las ventajas de esta arquitectura son:</string>
+    <string name="info51niv1">✧ El tamaño de las instrucciones no está relacionado con el de los datos \n
+        ✧ El tiempo de acceso de las instrucciones puede suponerse con el de los datos, logrando una mayor velocidad en cada operación.</string>
+    <string name="info52niv1">Las desventajas de esta arquitectura son:</string>
+    <string name="info53niv1">✧El hardware no puede manejar la combinación de las instrucciones del mismo ciclo, esto es llamado como riego estructural.\n
+	✧ Las instrucciones dependen de los resultados de otra instrucción previa, esto es llamado como riego de datos.</string>
+    <string name="multi">Multiprocesamiento </string>
+    <string name="info54niv1">Los multiprocesadores son considerados como computadoras que tienen memoria compartida, además de sus modelos de organización de memoria los cuales son UMA (Uniform Memory Access), NUMA (Nonuniform Memory Access) y COMA (Cache Only Memory Access).</string>
+    <string name="info55niv1">UMA (Acceso Uniforme a la Memoria) como lo dice su nombre, los accesos a la memoria tardan el mismo tiempo, sin embargo, está dividida en el módulo, los cuales pueden acceder a través de una red de interconexiones basada en swiches.</string>
+    <string name="info56niv1">Los sistemas NUMA facilitan la programación, que el tiempo de acceso es parecido. </string>
+    <string name="info57niv1">La diferencia entre NUMA y UMA es que los accesos a memoria pueden tener tiempos distintos. Las maquinas NUMA son compartidas, sin embargo, los módulos de memoria están distribuidos para así reducir la contención de acceso de memoria. </string>
+    <string name="cuanticas">Cuánticas</string>
+    <string name="info58niv1">Se clasifica como aquella que utiliza qubits en lugar de bits (Binarios 1 y 0)  y da lugar a nuevas puertas lógicas para nuevos algoritmos. Algo a destacar es que mientras un computador clásico equivale a una máquina de Turing, uno cuántico equivale a una máquina de Turing cuántica. </string>
+    <string name="Nivel2">Arquitectura de Computadoras</string>
+    <string name="subtema2.1">Análisis de los componentes</string>
+    <string name="infosub2.1">Las principales funciones que un computador puede llevar a cabo son: </string>
+    <string name="funcionesComputador">
+•	Procesamiento de datos: Los datos pueden adoptar una variedad de formas y de rango de los requisitos.\n
+•	Almacenamiento de datos: El computador debe de guardar temporalmente datos con lo que se está trabajando en el momento.\n
+•	Transferencia de datos: Cuando se reciben o se llevan datos a un dispositivo que está directamente conectado con el computador, el proceso se conoce como entrada/salida (E/S), y este dispositivo recibe el nombre de periférico. El proceso de transferir datos a largas distancias, desde o hacia un dispositivo remoto, recibe el nombre de comunicación de datos.\n
+•	Control: Esta actividad es ejercida por el(los) que proporcionan al computador instrucciones.</string>
+    <string name="cpu">CPU</string>
+    <string name="infocpu">Unidad Central de Procesamiento (CPU, Central Processing Unit) es aquello que controla el funcionamiento del computador y lleva a cabo sus funciones de procesamiento de datos. También es llamado como procesador.\n \n Sus principales componentes son:</string>
+    <string name="unidadcon">Unidad de control</string>
+    <string name="infounidadcon">Controla su funcionamiento.</string>
+    <string name="unidadarit">Unidad aritmético-lógica (ALU, Arithmetic Logic Unit) </string>
+    <string name="infounidadarit">Lleva a cabo las funciones de procesamiento de datos del computador.</string>
+    <string name="registro">Registro</string>
+    <string name="inforegistro">Proporciona almacenamiento interno.</string>
+    <string name="interconexion">Interconexiones</string>
+    <string name="infointerconexion">Son los mecanismos que proporcionan comunicación entre la unidad de control, la ALU y los registros.</string>
+    <string name="funcionamiento">Funcionamiento (ALU, unidad de control y registros)</string>
+    <string name="infofunc">ALU (Unidad Aritmético-Lógico) el conjunto de operadores que se encuentra en un computador la cual esta conformada por operadores, registro de estado, contador de programas y de direcciones de interrupción. Existen dos tipos de ALU las cuales son coma fija y flotante.\n
+    Fue considerado por Von Neumann como el primer diseño fundamental para el computador. \n
+    ALU se encara de realizar las operaciones aritméticas (+,-,*, etc) y de igual manera las lógicas (and, or, not, etc) sobre los datos. \n
+    La unidad de control tiene como función la toma de instrucciones de la memoria principal (fase de fetch), decodificar las instrucciones leídas y realizar las instrucciones.</string>
+    <string name="memoria">Memoria</string>
+    <string name="subtema2.1.2.1">Conceptos básicos del manejo de la memoria. </string>
+    <string name="memoinfo">La memoria principal almacena datos y programas por determinado tiempo. En ellos se pueden encontrar programas y datos (Código binario) que son ejecutados por el procesador.\n
+    La memoria secundaria tiene como función almacenar datos de manera indefinida.
+    </string>
+    <string name="subtema2.1.2.2">Memoria principal semiconductora</string>
+    <string name="infosub2.1.2.2">Esta memoria guarda temporalmente los datos y programas. Su nombre “semiconductora hace referencia a que esta realizada de chips electrónico silicio.\n Existen dos tipos: RAM  y ROM.</string>
+    <string name="subtema2.1.2.3">Memoria cache</string>
+    <string name="infosub2.1.2.3">Es una memoria altamente rápida que sirve al micro para tener datos que serán utilizados en futuras operaciones sin necesidad de acudir a la memoria RAM, así reduciendo el tiempo de espera.\n
+    Este tipo de memoria sirve como apoyo al procesador y que tiene la capacidad de trabajar a velocidades grandes. En ella se almacenan datos e instrucciones que se completaran en un corto plazo.</string>
+    <string name="trestipos">Existen 3 tipos las cuales son L1, L2 y L3.</string>
+    <string name="cache1">Caché 1</string>
+    <string name="infocache1">Tiene un nivel de velocidad básico, es la más cercana al procesador.</string>
+    <string name="cache2">Caché 2</string>
+    <string name="infocache2">Es el intermedio por lo que tiene un equilibrio entre capacidad y velocidad.</string>
+    <string name="cache3">Caché 3</string>
+    <string name="infocache3">Es inferior a las dos anteriores por lo que tiene mayor capacidad.</string>
+    <string name="subtema2.1.3">Manejo de la entrada/salida</string>
+    <string name="info2.1.3">Una computadora necesita dispositivos de entrada y salida, es decir comunicación a través de subsistemas.\n \n
+    La funcionalidad de los dispositivos de entrada/salida son la transferencia de señales de comunicación, sincronización en envíos de datos a través de la memoria y de la misma CPU.</string>
+    <string name="subtema2.1.3.1">Módulos de entrada/salida</string>
+    <string name="info2.1.3.1">Los módulos de E/S son dispositivos periféricos los cuales permiten el envió de información del mundo exterior a la misma CPU.\n \n
+    Una vez hecha la transferencia se necesita la traducción de información en una interfaz que lograra verificar e interpretar la información asíncrona y analógica.\n \n
+    Posteriormente debe de mantener la comunicación del estado del periférico y mantener su protocolo de comunicaciones.</string>
+    <string name="subtema2.1.3.2">Entrada/salida programada</string>
+    <string name="info2.1.3.2">La Unidad Central de Procesamiento es la única encargada del control de las operaciones de entrada y salida. Es decir, es la única que puede indicar y acabar con la trasferencia.</string>
+    <string name="subtema2.1.3.3">Entrada/salida mediante interrupciones</string>
+    <string name="info2.1.3.3">Para que se cumpla la función de E/S de una CPU mediante el proceso cumplira dos funciones: la primera es una activación de interrupción y la segunda hacer una transferencia de datos.</string>
+    <string name="subtema2.1.3.4">Acceso directo a memoria</string>
+    <string name="info2.1.3.4">DMA (Direct Memory Access) es uno de los procesadores con la capacidad de tener una transferencia grande de datos.</string>
+    <string name="subtema2.1.3.5">Canales y procesadores de entrada/salida</string>
+    <string name="info2.1.3.5">Uno de los recientes sistemas de entrada y salida es capaz de tener mayor número de operaciones que son complejas en gran parte.</string>
+    <string name="subtema2.1.4">Buses</string>
+    <string name="info2.1.4">Se refiere a las rutas entre componentes de la computadora.</string>
+    <string name="subtema2.1.4.1">Tipos de buses</string>
+    <string name="dostipos">Existen dos tipos de buses principales:</string>
+    <string name="busdedatos">Bus de datos</string>
+    <string name="busdedatos16">Es aquel que es considerado ruta la cual conecta la CPU, la memoria y los demás dispositivos de hardware en la tarjeta madre. Los buses de datos pueden ser de 16 y 32 bits y pueden transferir 2 y 4 bytes.\n</string>
+    <string name="busdedatos32">Por otro lado, los bus de 32 bits son Arquitectura de Microcanal (Micro Channel Architecture: MCA) de IBM, Arquitectura Industrial Extendida Estandar (Extended Industry Standard Architecture EISA) y Componentes Perifericos (Peripheral Component Interconnect: PCI) el cual facilita la integración de nuevos tipos de datos como el sonido, video y gráficos, convirtiéndolo en el ganador de todos los ejemplares.</string>
+    <string name="busdedir">Bus de direcciones</string>
+    <string name="busdedirecciones">Al igual que los buses de datos es definido como juego de cables que conecta la CPU a la RAM.\n
+        La importancia de este tipo de buses es en la cantidad máxima de direcciones con base a los cables.</string>
+    <string name="subtema2.1.4.2">Estructura de los buses</string>
+    <string name="info2.1.4.2">El Bus es un sistema con 50 y 100 líneas, las cuales cada un tiene su propio significado y por lo tanto su propia función. Cabe mencionar que estos datos son de tipo binarios.</string>
+    <string name="subtema2.2.5">Interrupciones</string>
+    <string name="info2.2.5">El Bus es un sistema con 50 y 100 líneas, las cuales cada un tiene su propio significado y por lo tanto su propia función. Cabe mencionar que estos datos son de tipo binarios.</string>
+    <string name="Nivel3">Conjunto de instrucciones</string>
+    <string name="subtema3.1">Formato de instrucciones </string>
+    <string name="info1niv3">Las instrucciones son palabras del lenguaje que entiende la máquina, el conjunto de instrucciones es un vocabulario. Las secuencias de máquina o instrucciones en lenguaje ensamblador se ejecutan de arriba hacia abajo a menos que se especifique de manera explícita un orden de ejecución diferente mediante las instrucciones jump (saltar) o Branch (bifurcación).</string>
+    <string name="reducer">RISC (reduced instruction-set computer, computadora con conjunto de instrucciones reducido)</string>
+    <string name="info2niv3">cuya meta es ejecutar operaciones de rápido uso.</string>
+    <string name="register">Instrucciones register (registro) o tipo R</string>
+    <string name="info3niv3"> operan en los dos registros en los campos rs y rt y almacenan el resultado en el registro rd. El campo función (fn) sirve como una extensión de los opcode para permitir que se definan mas operaciones y que e use el campo cantidad de corrimiento (sh) en instrucciones que especifican una cantidad de corrimiento constante.</string>
+    <string name="loadstore">Instrucciones load y store </string>
+    <string name="info4niv3">Transfieren palabras completas (32 bits) entre memoria y registro. Cada una de esas instrucciones especifica un registro y una dirección de memoria. El registro, que es el destino de datos para cargar y fuente de datos para almacenar, se especifica en el campo rt de una instrucción de formato I. \n
+    Una pequeña constante que sea representable en 16 bits o menos, se puede cargar en un registro mediante una sola instrucción add. Cuyo otro operando es el registro $zero (que siempre retiene 0).</string>
+    <string name="instlsb">Instrucciones load, store o branch</string>
+    <string name="info5niv3">El campo de 16 bits se interpreta como un offset (desplazamiento), o dirección relativa, que se debe agregar al valor (base) en el registro rs (contador de programa) para obtener una dirección de memoria para lectura o escritura (transferencia de control).</string>
+    <string name="sub3.2">Pipeline de instrucciones.</string>
+    <string name="infopipe">Es considerada como una técnica de los CPU para hacer instrucciones se realicen de manera rápida, esto lo logra hacer con etapas y procesándolas de manera simultánea. Es decir, mientras unas se están ejecutando, otras se están buscando </string>
+    <string name="Nivel4">Programación en lenguaje ensamblador</string>
+    <string name="subtema4.1">Introducción al lenguaje ensamblador </string>
+    <string name="informacion4_1">El lenguaje ensamblador es un lenguaje de programación de bajo nivel, específico para arquitecturas como x86 o ARM. Cada instrucción en ensamblador representa una operación del código máquina. Un ensamblador convierte estos programas en código máquina, creando un archivo que la computadora puede ejecutar. </string>
+    <string name="introduccionLenguaje">El lenguaje ensamblador es un lenguaje de programación de bajo nivel diseñado para una arquitectura específica, como x86 o ARM. </string>
+    <string name="introduccionLenguaje2">Funciona como una representación simbólica del código máquina, donde cada instrucción en ensamblador corresponde a una operación del código máquina. Un programa ensamblador se traduce a código máquina mediante un ensamblador, generando un archivo que puede ser cargado en memoria y ejecutado por la computadora. </string>
+    <string name="ventajas">Ventajas</string>
+    <string name="infoven">Las ventajas son las siguientes:</string>
+    <string name="velocidad">Velocidad:</string>
+    <string name="p_ventaja">Los programas en ensamblador suelen ejecutarse más rápido, ya que están más cerca del código máquina y no requieren traducciones adicionales. </string>
+    <string name="controln4">Control:</string>
+    <string name="s_ventaja">Permite un control detallado sobre la memoria y el hardware, facilitando la optimización del rendimiento y el acceso a funciones de bajo nivel al sistema.</string>
+    <string name="tamaño">Tamaño:</string>
+    <string name="t_ventaja">Los programas pueden reducir su tamaño, ya que no dependen de bibliotecas externas o códigos de soporte. </string>
+    <string name="aprendizaje">Aprendizaje:</string>
+    <string name="c_ventaja">Es útil para entender cómo funcionan las computadoras a un nivel más básico, lo que puede ser beneficioso para los programadores.</string>
+    <string name="desventajas">Desventajas</string>
+    <string name="infodesv">Las desventajas son las siguientes: </string>
+    <string name="p_desventaja">La falta de sintaxis de alto nivel complica la escritura y la identificación de errores en el código. </string>
+    <string name="s_desventaja">Es más difícil de leer y comprender en comparación con lenguajes de alto nivel, lo que puede hacer el mantenimiento más complicado. </string>
+    <string name="t_desventaja">Los programas son específicos para una arquitectura, lo que dificulta su portabilidad entre diferentes sistemas. </string>
+    <string name="c_desventaja">Requiere que el programador maneje manualmente detalles complejos, lo que puede aumentar el riesgo de errores y fallos.</string>
+    <string name="subtema4.2">Programación básica en ensamblador </string>
+    <string name="subtema4.2.1">Estructura de programa en ensamblador </string>
+    <string name="infosub4.2.1">Las directivas son las siguientes: </string>
+    <string name="code">.CODE</string>
+    <string name="infocode"> Señala la sección del programa que contiene las instrucciones. </string>
+    <string name="data">.DATA</string>
+    <string name="infodata">Indica la sección del programa donde se declaran las variables. </string>
+    <string name="model">.MODEL</string>
+    <string name="infomodel">se utiliza para definir características clave de un programa, como el modelo de memoria, el esquema de nomenclatura de procedimientos y la convención para el paso de parámetros. </string>
+    <string name="infomodel2">Estos aspectos son especialmente relevantes cuando otros lenguajes de programación interactúan con código en ensamblador. La sintaxis de la directiva .MODEL es: .MODEL modelomemoria [,opcionesmodelo] </string>
+    <string name="sintafun">Sintaxis de funciones </string>
+    <string name="info1niv4">La sintaxis para definir y llamar funciones en ensamblador puede variar ligeramente según el ensamblador utilizado (como MASM o NASM), pero generalmente sigue un formato similar. </string>
+    <string name="sintinterrup">Sintaxis de interrupciones</string>
+    <string name="info2niv4">Una interrupción es un evento que interrumpe la ejecución normal de un programa para ejecutar una rutina de servicio especial. Su principal característica es que, al finalizar, permite que el programa retome la ejecución exactamente desde el punto donde fue interrumpido. </string>
+    <string name="info3niv4">La instrucción INT se utiliza para invocar un procedimiento de interrupción, también conocido como manejador de interrupciones. Antes de ejecutar la instrucción INT, es necesario cargar uno o más parámetros en los registros. Específicamente, el registro AH debe contener un número que identifique el procedimiento a ejecutar. Dependiendo de la función, pueden ser necesarios otros registros para pasar valores adicionales.La sintaxis es: </string>
+    <string name="info4niv4">INT número </string>
+    <string name="info5niv4">Cuando un programa llama a la instrucción INT, la CPU sigue estos pasos: </string>
+    <string name="paso1">Paso 1</string>
+    <string name="info6niv4">Multiplica el operando de la instrucción INT por 4 para encontrar la entrada correspondiente en la tabla de vectores de interrupción.</string>
+    <string name="paso2">Paso 2</string>
+    <string name="info7niv4">La CPU guarda las banderas y una dirección de retorno de 32 bits en la pila, desactiva las interrupciones de hardware y realiza una llamada a la dirección ubicada en la tabla (por ejemplo, F000:F065).</string>
+    <string name="paso3">Paso 3</string>
+    <string name="info8niv4">Se ejecuta el manejador de interrupciones en la dirección especificada hasta que se alcanza la instrucción IRET. </string>
+    <string name="paso4">Paso 4</string>
+    <string name="info9niv4">La instrucción IRET recupera las banderas y la dirección de retorno de la pila, permitiendo que el procesador reanude la ejecución justo después de la instrucción INT que se llamó.</string>
+    <string name="info10niv4">Las interrupciones de software invocan rutinas de servicio de interrupciones (ISRs), que están ubicadas en el BIOS o en DOS. A continuación, en la tabla, se presentan algunas de las interrupciones más comunes.</string>
+    <string name="sub4.2.4">Instrucciones aritméticas, instrucciones lógicas</string>
+    <string name="ejemplo">Ejemplo:</string>
+    <string name="arit">Instrucciones aritméticas</string>
+    <string name="inarit">Las instrucciones aritméticas son las siguientes:</string>
+    <string name="incdec">Instrucción INC y DEC</string>
+    <string name="info11niv4">Las instrucciones INC (incremento) y DEC (decremento) suman 1 y restan 1 de un solo operando, respectivamente\n
+    La sintaxis es:</string>
+    <string name="six1">★ INC reg/mem \n
+    ★ DEC reg/mem </string>
+    <string name="expejem">Este código ensamblador ilustra el uso de las instrucciones INC (Incrementar) y DEC (Decrementar). INC suma 1 a la variable miPalabra, de 1000h a 1001h. Luego, el valor se mueve al registro BX, donde DEC le resta 1.</string>
+    <string name="add">Instrucción ADD </string>
+    <string name="info12niv4">La instrucción ADD suma un operando de origen con uno de destino del mismo tamaño.\n
+    La sintaxis es: </string>
+    <string name="six2">☸ ADD destino, origen</string>
+    <string name="info13niv4">El operando de origen no se modifica durante la operación, y el resultado de la suma se guarda en el operando de destino. El conjunto de posibles operandos es el mismo que para la instrucción MOV.</string>
+    <string name="info14niv4">Se definen dos variables, var1 y var2, con valores hexadecimales. La instrucción mov carga el valor de var1 en el registro EAX. Luego, la instrucción add suma var2 al valor en EAX, resultando en EAX = 30000h.</string>
+    <string name="sub">Instrucción SUB</string>
+    <string name="info15niv4">La instrucción SUB resta un operando de origen de un operando de destino. Las operaciones que se pueden realizar son las mismas que para las instrucciones ADD y MOV.\n</string>
+    <string name="sintaxisn4">Su sintaxis es:</string>
+    <string name="six3">SUB destino, origen</string>
+    <string name="info16niv4">Se definen dos variables de 32 bits, var1 y var2. La instrucción mov coloca el valor de var1 en el registro EAX. Luego, la instrucción sub resta var2 de EAX, resultando en EAX = 20000h </string>
+    <string name="neg">Instrucción NEG</string>
+    <string name="info17niv4">cambia el signo de un número, convirtiéndolo en su complemento a dos. Se pueden usar los siguientes operandos:</string>
+    <string name="six4">⦿ NEG reg (registro)\n
+    ⦿ NEG mem (memoria)</string>
+    <string name="info18niv4">Para calcular el complemento a dos de un número, se invierten todos los bits del operando de destino y se suma 1.</string>
+    <string name="info19niv4">◆ Carga de Valor: Se carga el valor 10 en el registro EAX.\n
+    ◆ Negación: La instrucción neg convierte 10 en -10, representado como FFFFFFF6 en hexadecimal (complemento a dos).</string>
+    <string name="mul">Instrucción MUL </string>
+    <string name="info20niv4">Multiplicación sin signo, tiene tres variantes:</string>
+    <string name="six5">✱ MUL r/m8: Multiplica un operando de 8 bits por AL.\n
+    ✱ MUL r/m16: Multiplica un operando de 16 bits por AX.\n
+    ✱ MUL r/m32: Multiplica un operando de 32 bits por EAX.</string>
+    <string name="info21niv4">El multiplicador y el multiplicando deben ser del mismo tamaño, y el producto es del doble de ese tamaño. Se aceptan operandos de registro y de memoria, pero no operandos inmediatos. </string>
+    <string name="info21niv4_2">La operación no causa desbordamiento, y se activan las banderas de Acarreo y Desbordamiento si la parte alta del producto no es cero.\n
+    La tabla muestra el multiplicando predeterminado y el producto, dependiendo del tamaño del multiplicador. </string>
+    <string name="info22niv4">Las siguientes instrucciones multiplican AL por BL, almacenando el producto en AX. La bandera Acarreo se borra (CF= 0) debido a que AH (la mitad superior del producto) es igual a cero: </string>
+    <string name="div">Instrucción DIV</string>
+    <string name="info23niv4">(división sin signo) se utiliza para realizar divisiones de enteros de 8, 16 y 32 bits. El operando de memoria o registro es el divisor.</string>
+    <string name="infoniv4_formato">Los formatos son:</string>
+    <string name="six6">◈ DIV r/m8 \n
+    ◈ DIV r/m16 \n
+    ◈ DIV r/m32</string>
+    <string name="info24niv4">La siguiente tabla muestra la relación entre el dividendo, el divisor, el cociente y el residuo:</string>
+    <string name="info25niv4">Las siguientes instrucciones realizan una división sin signo de 16 bits (8003h/100h), produciendo un cociente de 80h y un residuo de 3. DX contiene la parte superior del dividendo, por lo que debe borrarse antes de ejecutar la instrucción DIV: </string>
+    <string name="logicas">Instrucciones Lógicas</string>
+    <string name="info26niv4"> Las instrucciones lógicas del procesador, como AND, OR, XOR y NOT, se utilizan para manipular bits según lo requiera el programa. Estas operaciones bit a bit afectan los operandos y actualizan las banderas de estado</string>
+    <string name="and">Instrucción AND </string>
+    <string name="info27niv4">La instrucción AND realiza una operación booleana AND a nivel de bits entre dos operandos, almacenando el resultado en el operando de destino. La sintaxis es:</string>
+    <string name="six7">AND destino, origen</string>
+    <string name="info28niv4">Se permiten las siguientes combinaciones de operandos:</string>
+    <string name="six8"> ⤔ AND reg,reg \n ⤔ AND reg,mem \n ⤔ AND reg,imm \n ⤔ AND mem,reg \n ⤔ AND mem,imm </string>
+    <string name="info29niv4">Los operandos pueden ser de 8, 16 o 32 bits y deben ser del mismo tamaño. La regla para cada par de bits es la siguiente: si ambos bits son 1, el bit resultante es 1; de lo contrario, es 0. La tabla de verdad para la operación AND es:</string>
+    <string name="info30niv4">La instrucción AND se utiliza frecuentemente para borrar bits seleccionados mientras se preservan otros. En el siguiente ejemplo, los cuatro bits superiores se borran y los cuatro bits inferiores permanecen sin cambios:\n
+        Las siguientes instrucciones llevan a cabo esta operación:</string>
+    <string name="info31niv4">Además, la instrucción AND siempre borra las banderas de Desbordamiento y Acarreo, y modifica las banderas de Signo, Cero y Paridad de acuerdo con el valor del operando de destino.</string>
+    <string name="or">Instrucción OR</string>
+    <string name="info32niv4">La instrucción OR realiza una operación lógica OR bit a bit entre dos operandos y almacena el resultado en el operando de destino. Esto significa que, para cada bit correspondiente en los dos operandos, el bit de salida será 1 si al menos uno de los bits de entrada es 1.</string>
+    <string name="info32.1niv4">La sintaxis general de la instrucción OR es:</string>
+    <string name="six9">OR destino, origen</string>
+    <string name="info33niv4">Los operandos pueden ser registros, memoria o valores inmediatos, y deben tener el mismo tamaño (8, 16 o 32 bits). </string>
+    <string name="info33niv4com">Las combinaciones válidas de operandos son:</string>
+    <string name="six10">❖ OR reg, reg\n
+    ❖ OR reg, mem\n
+    ❖ OR reg, imm\n
+    ❖ OR mem, reg\n
+    ❖ OR mem, imm</string>
+    <string name="info34niv4">La operación OR es útil para establecer o activar bits específicos en un operando, mientras se preservan los demás bits.</string>
+    <string name="info34.1niv4">Al utilizar la instrucción OR, también se modifican las banderas de Signo, Cero y Paridad según el resultado de la operación, pero no se afectan las banderas de Desbordamiento y Acarreo.</string>
+    <string name="info34niv_nuevo">La siguiente tabla de verdad describe la expresión booleana x ∨ y:</string>
+    <string name="info35niv4">A menudo, la instrucción OR se utiliza para activar los bits seleccionados y preservar los demás. En el siguiente ejemplo se aplica un OR entre los valores 3Bh y 0Fh, lo que activa los 4 bits inferiores del resultado, mientras los 4 bits superiores permanecen sin cambios.</string>
+    <string name="info35niv4_2">Además, la instrucción OR puede usarse para convertir un byte que contiene un entero entre 0 y 9 a su representación ASCII. Por ejemplo, si AL = 05h, se puede aplicar un OR con 30h para convertirlo al código ASCII del dígito 5 (35h).\n
+    Las instrucciones en lenguaje máquina para hacer esto son:</string>
+    <string name="info36niv4">La instrucción OR siempre borra las banderas de Acarreo y Desbordamiento. Sin embargo, modifica las banderas de Signo, Cero y Paridad de acuerdo con el valor del operando de destino después de la operación.</string>
+    <string name="info37niv4">puede aplicar OR a un número con sí mismo (o cero) para obtener cierta información acerca de su valor:</string>
+    <string name="info38niv4">Los valores de las banderas Cero y Signo indican lo siguiente acerca del contenido de AL:</string>
+    <string name="xor">Instrucción XOR</string>
+    <string name="info39niv4">La instrucción XOR (OR Exclusivo) realiza una operación booleana entre cada par de bits correspondientes en dos operandos y almacena el resultado en el operando de destino.\n
+    La sintaxis general es:</string>
+    <string name="six11">XOR destino, origen</string>
+    <string name="info40niv4">Al igual que las instrucciones AND y OR, los operandos pueden ser registros, memoria o valores inmediatos, y deben tener el mismo tamaño (8, 16 o 32 bits).\n
+    El funcionamiento de la instrucción XOR es el siguiente:</string>
+    <string name="info41niv4">✦ Si ambos bits correspondientes en los operandos son iguales (ambos 0 o ambos 1), el resultado será 0.\n
+    ✦ Si los bits correspondientes son diferentes (uno es 0 y el otro es 1), el resultado será 1.</string>
+    <string name="info42niv4">La instrucción XOR es útil para realizar operaciones de intercambio, enmascaramiento y detección de cambios en bits.\n
+    La tabla de verdad que describe la expresión booleana x ⊕ y es la siguiente:</string>
+    <string name="info43niv4">La instrucción XOR tiene algunas propiedades interesantes. Un bit al que se le aplica XOR con 0 mantiene su valor original, mientras que un bit al que se le aplica XOR con 1 se complementa. Además, aplicar XOR dos veces al mismo operando revierte el resultado al valor original, como se muestra en la tabla de verdad.</string>
+    <string name="info43niv4agregado">Esta propiedad "reversible" de XOR lo convierte en una herramienta útil.Esto último se muestra en la siguiente tabla de verdad:</string>
+    <string name="info44niv4"> En cuanto a las banderas, la instrucción XOR siempre borra las banderas de Desbordamiento y Acarreo, pero modifica las banderas de Signo, Cero y Paridad según el resultado de la operación.</string>
+    <string name="not">instrucción NOT</string>
+    <string name="info46niv4">La instrucción NOT realiza la operación de complemento a uno sobre un operando, cambiando el valor de todos sus bits.\n
+    Se permiten los siguientes tipos de operandos:</string>
+    <string name="six12">❧ NOT reg\n
+    ❧ NOT mem </string>
+    <string name="info47niv4">El complemento a uno de F0h es 0Fh:</string>
+    <string name="info48niv4">Ninguna bandera se ve afectada por la instrucción NOT.</string>
+    <string name="control">Instrucciones de Control</string>
+    <string name="info49niv4">Las instrucciones de control son las siguientes:</string>
+    <string name="jmp">JMP</string>
+    <string name="info50niv4">La instrucción JMP permite cambiar la ejecución del programa de manera incondicional a una dirección específica, que se define mediante una etiqueta.\n
+    Su sintaxis es:</string>
+    <string name="six13">JMP destino</string>
+    <string name="info51niv4">Cuando se ejecuta, la CPU ajusta el apuntador de instrucciones al desplazamiento correspondiente a la etiqueta, haciendo que el programa continúe desde ese punto. Generalmente, los saltos solo pueden dirigirse a etiquetas dentro del procedimiento actual. La instrucción JMP facilita la creación de ciclos.</string>
+    <string name="info52niv4">Se puede hacer un salto a una etiqueta que esté al inicio del ciclo:</string>
+    <string name="info53niv4">Dado que JMP es incondicional, el ciclo seguirá repitiéndose indefinidamente a menos que se establezca una forma de interrumpirlo.</string>
+    <string name="loop">LOOP</string>
+    <string name="info54niv4">La instrucción LOOP permite repetir un bloque de instrucciones un número específico de veces. Utiliza el registro ECX como contador, que se decrementa automáticamente en cada iteración del ciclo.\n
+    Su sintaxis es:</string>
+    <string name="six14">LOOP destino</string>
+    <string name="info55niv4">El proceso de ejecución de LOOP consta de dos pasos. Primero, se resta 1 al valor de ECX. Luego, se compara ECX con cero. Si ECX no es igual a cero, se salta a la etiqueta indicada por destino. Si es igual a cero, no se realiza el salto y el control pasa a la siguiente instrucción después del ciclo.</string>
+    <string name="info55.1niv4">En el modo de direccionamiento real, el registro CX es el contador predeterminado para la instrucción LOOP. También existen variantes como LOOPD, que utiliza ECX, y LOOPW, que utiliza CX como contadores de ciclo.</string>
+    <string name="info56niv4">Si inicializamos AX en 0 y ECX en 5, el ciclo incrementará AX en 1 en cada iteración, terminando con AX igual a 5 y ECX en 0:</string>
+    <string name="info57niv4">Un error común es inicializar ECX en 0 antes de un ciclo, lo que provoca que LOOP decremente ECX a FFFFFFFFh, resultando en un ciclo que se repite 4,294,967,296 veces.\n
+    Si se modifica ECX dentro del ciclo, LOOP puede no funcionar correctamente.</string>
+    <string name="info57.1niv4">Como regla general, se recomienda no anidar ciclos más de dos niveles, ya que esto complica la administración de los contadores. Si se requieren más niveles de anidación, es mejor mover algunos ciclos internos a subrutinas.</string>
+    <string name="mov">MOV</string>
+    <string name="info58niv4">La instrucción MOV se utiliza para copiar datos de un operando de origen a un operando de destino. Es fundamental en casi todos los programas, y su formato básico es:</string>
+    <string name="six15">MOV destino, origen</string>
+    <string name="info59niv4">Esto significa que el contenido del operando de destino se actualiza, mientras que el operando de origen permanece sin cambios.\n
+    Esta operación es similar a la asignación en lenguajes como C++ o Java:</string>
+    <string name="six16">destino = origen;</string>
+    <string name="reglasmov">Reglas para el uso de MOV:</string>
+    <string name="info60niv4">•	Ambos operandos deben ser del mismo tamaño.\n
+    •	No se pueden usar dos operandos de memoria.\n
+    •	Los registros CS, EIP e IP no pueden ser el destino.\n
+    •	No se puede mover un valor inmediato a un registro de segmento.</string>
+    <string name="variantesmov">Variantes generales de MOV excluyendo los registros de segmento:</string>
+    <string name="six17">•	MOV reg, reg\n
+    •	MOV mem, reg\n
+    •	MOV reg, mem\n
+    •	MOV mem, imm\n
+    •	MOV reg, imm</string>
+    <string name="destino">En modo protegido, no se deben modificar directamente los registros de segmento. En modo real, se permite mover entre registros y segmentos, excepto que CS no puede ser un destino:</string>
+    <string name="six18">•	MOV r/m16, sreg\n
+    •	MOV sreg, r/m16</string>
+    <string name="info61niv4">No se puede mover directamente datos de una ubicación de memoria a otra con una sola instrucción MOV. En su lugar, se debe mover primero el valor a un registro y luego a la segunda ubicación de memoria.</string>
+    <string name="info62niv4">Es importante considerar el tamaño mínimo de bytes necesarios al copiar una constante entera a una variable o registro.</string>
+    <string name="call">CALL</string>
+    <string name="info63niv4">La instrucción CALL se utiliza para invocar un procedimiento, dirigiendo al procesador a comenzar la ejecución en una nueva ubicación de memoria.\n Al ejecutar CALL, se realiza lo siguiente:</string>
+    <string name="info64niv4">•	Dirección de Retorno: La dirección de la instrucción siguiente (donde se llamó a CALL) se almacena en la pila.\n
+    •	Cambio de Dirección: La dirección del procedimiento llamado se carga en el registro apuntador de instrucciones (EIP en modo de 32 bits o IP en modo de 16 bits), permitiendo que el procesador ejecute el código del procedimiento.</string>
+    <string name="info65niv4">Si en el procedimiento principal (main) se encuentra la instrucción CALL en el desplazamiento 00000020, y esta instrucción ocupa cinco bytes, la siguiente instrucción (como un MOV) estará en el desplazamiento 00000025.</string>
+    <string name="ret">RET</string>
+    <string name="info66niv4">La instrucción RET se utiliza para finalizar un procedimiento y regresar al punto donde se llamó. Su funcionamiento es el siguiente:</string>
+    <string name="info67niv4">■ Recuperación de la Dirección de Retorno: Al ejecutar RET, se extrae la dirección almacenada en la pila (que fue guardada por la instrucción CALL) y se coloca en EIP, reanudando la ejecución en el punto correcto del programa.</string>
+    <string name="info67_1niv4">■ Actualización de la Pila: Después de recuperar la dirección, el puntero de pila (ESP) se decrementa para apuntar al valor anterior en la pila, manteniendo la estructura de la misma.</string>
+    <string name="info68niv4">En el procedimiento MiSub, la ejecución continúa hasta que se encuentra la instrucción RET.</string>
+    <string name="info69niv4">Al ejecutar RET, el procesador regresa a la dirección que estaba en la pila, permitiendo que la ejecución continúe desde el desplazamiento 00000025 en el procedimiento principal.</string>
+    <string name="subtema4.3">Lenguaje maquina</string>
+    <string name="info70niv4">El Lenguaje Máquina es la representación binaria de las instrucciones que el procesador puede ejecutar directamente.</string>
+    <string name="info71niv4">Consiste en secuencias de 0 y 1 que representan operaciones y comandos. Es el nivel más básico de programación, donde el hardware ejecuta las instrucciones sin necesidad de traducción.\nSe compone de dos elementos fundamentales:</string>
+    <string name="opera">Operaciones</string>
+    <string name="info72niv4">Son los tipos de acciones que el procesador debe realizar, como operaciones aritméticas, lógicas o de control.</string>
+    <string name="comandos">Comandos</string>
+    <string name="info73niv4">También conocidos como operandos, son los datos o ubicaciones de memoria sobre los cuales se ejecutan las operaciones. Pueden ser valores directos, direcciones de memoria o registros específicos del procesador.</string>
+    <string name="caracteristicas">Características</string>
+    <string name="info74niv4">☑ El lenguaje máquina ejecuta un conjunto de operaciones predeterminadas, conocidas como microoperaciones, que incluyen operaciones aritméticas, lógicas y de control.\n☑ Es dependiente de la arquitectura, lo que significa que un programa máquina diseñado para una arquitectura Intel x86 no funcionará en una arquitectura Power PC de IBM de manera nativa.\n☑ Algunos microprocesadores implementan más funcionalidades (CISC), pero suelen ser más lentos que los RISC, que cuentan con registros más grandes.</string>
+    <string name="subtema4.4">Interacciones con el sistema operativo</string>
+    <string name="info75niv4">Las interacciones entre un programa escrito en lenguaje ensamblador y el sistema operativo (SO) son fundamentales para realizar tareas como la gestión de memoria, la entrada/salida (E/S), y el manejo de procesos. A continuación, se describen las principales formas en que un programa en ensamblador puede interactuar con el sistema operativo.</string>
+    <string name="llamadas">Llamadas al Sistema (System Calls)</string>
+    <string name="info76niv4">Las llamadas al sistema son la principal forma de interacción entre un programa y el sistema operativo. Estos son algunos ejemplos comunes de llamadas al sistema:</string>
+    <string name="lectura">Lectura de Archivos</string>
+    <string name="info77niv4">Permite que un programa lea datos desde un archivo.</string>
+    <string name="escritura">Escritura de Archivos</string>
+    <string name="info78niv4">Permite que un programa escriba datos en un archivo.</string>
+    <string name="gestionpro">Gestión de Procesos</string>
+    <string name="info79niv4">Permite crear, terminar o manipular procesos.</string>
+    <string name="acceso">Acceso a Dispositivos</string>
+    <string name="info80niv4">Permite la interacción con dispositivos de hardware como teclados, ratones y pantallas.</string>
+    <string name="gestionmemo">Gestión de Memoria</string>
+    <string name="info81niv4">El sistema operativo gestiona la memoria de forma que los programas pueden solicitar bloques de memoria para su uso. En ensamblador, esto puede implicar:</string>
+    <string name="reservar">Reservar Memoria</string>
+    <string name="info82niv4">Usar funciones específicas del sistema operativo para solicitar memoria dinámica.</string>
+    <string name="liberar">Liberar Memoria</string>
+    <string name="info83niv4">Devolver la memoria al sistema operativo cuando ya no se necesita.</string>
+    <string name="manejoerro">Manejo de Errores</string>
+    <string name="info84niv4">Los programas en ensamblador deben manejar errores que pueden ocurrir durante las interacciones con el sistema operativo. Esto puede incluir:</string>
+    <string name="verificacion">Verificación de Códigos de Retorno</string>
+    <string name="info85niv4">Después de realizar una llamada al sistema, se debe verificar el código de retorno para determinar si la operación fue exitosa.</string>
+    <string name="manejoexc">Manejo de Excepciones</string>
+    <string name="info86niv4">Implementar rutinas para gestionar excepciones o errores inesperados.</string>
+    <string name="Nivel5">Microprocesador</string>
+    <string name="infomicro">El microprocesador también llamado procesador es el componente electrónico principal y más complejo de una computadora, es decir es el cerebro de la computadora, encargado de la ejecución de programas desde el sistema operativo que es el hardware hasta las aplicaciones que usa el usuario  </string>
+    <string name="arqui">Arquitectura básica y sus operaciones </string>
+    <string name="infoarqui">el microprocesador tiene similitud con una computadora en donde se realiza cálculos con un programa de control que ayudo a la fabricación de muchas calculadoras y otros más productos en donde algunas veces es llamado unidad microprocesadora (MPU) que por lo tanto es una unidad que ejecuta datos que también fue usada en la CPU.\n
+    El microprocesador está compuesto por varias partes:
+    </string>
+    <string name="encapsulado">Encapsulado</string>
+    <string name="infoencap">Es el encargado de proteger el chip de silicio del microprocesador, previniendo daños por oxidación y facilitando su conexión a la placa base. </string>
+    <string name="memoriaca">Memoria cache</string>
+    <string name="infomemoca1">Es una memoria veloz que emplea el microprocesador para acceder rápidamente a los datos que probablemente lo utilice, evitando que se utilice la memoria RAM y acelerando así las operaciones.</string>
+    <string name="infomemoca2">Entre esas memorias esta la cache de primer nivel o llama L1 que está integrada, las más modernas que utilizan el cache de segundo nivel o L2 y poco utilizado el cache de tercer nivel o L3 que tiene mayor capacidad, pero menor capacidad que L1 y L2.</string>
+    <string name="copro">Coprocesador matemático</string>
+    <string name="infocopro">Que ahora está integrado en la mayoría de los microprocesadores, se especializa en los cálculos de punto flotante es decir números decimales y forma parte de la unidad de procesamiento lógico, junto con los registros, unidad de control, la memoria y el bus de datos. </string>
+    <string name="registros">Registros</string>
+    <string name="inforegistros">Son pequeñas memorias internas del microprocesador, usadas para propósitos específicos. Existen varios grupos, algunos que son controlados por el programador y otros usados internamente por la CPU en total hay 32 registros. </string>
+    <string name="infomemo">Es la que almacena tanto las instrucciones de los programas como los datos que se utilizan. El procesador accede a esta información desde la memoria para ejecutar esas instrucciones, es la parte fundamental del ordenador, proporcionando así un espacio de almacenamiento para las operaciones en curso. </string>
+    <string name="puerto">Puertos</string>
+    <string name="infopuerto">Son medios de comunicación del procesador con el mundo externo, que tiene similitud a un número de teléfono, que cada componente con el que se comunica el procesador tiene un numero de puerto asignado que se utiliza para que se establezca la conexión.</string>
+    <string name="subtema5.2">Tipos De Arquitecturas En La Evolución Del CPU </string>
+    <string name="tipos">Los tipos de arquitecturas son las siguientes:</string>
+    <string name="CISC">CISC</string>
+    <string name="infoCISC">Llamado en ingles Complex Instruction Set Computer se emplea a menudo la microprogramación para interpretar cada instrucción como un pequeño programa, pero la microprogramación no define el CISC.</string>
+    <string name="RISC">RISC</string>
+    <string name="infoRISC">Que sus siglas significan Reduced Instruction Set Computer utiliza un conjunto de instrucciones muy reducido, basado en estructuras simples, por lo que resulta en una CPU de menor complejidad general.</string>
+    <string name="numero">8086</string>
+    <string name="infonum">Fue uno de los primeros microprocesadores de 16 bits, fue muy sofisticado en esa época, las características que incluía ese procesador era un bus de datos de 16 bits, un bus de direcciones de 20 bits, funcionamiento con una sola alimentación de 5 voltios, dos unidades de procesamiento internas en donde una es para la comunicación de buses y la otra para la ejecución de instrucciones y un conjunto de registros de 16 bits.</string>
+    <string name="infocoprose">El coprocesador 80287 aunque ofreció mejoras en velocidad y capacidad de cálculo al 80286, el desarrollo de este último fue limitado dando preferencia y próxima aparición del 80386 y su innovadora arquitectura.</string>
+    <string name="subtema5.3">Arquitectura multinúcleo</string>
+    <string name="infoarquitec">El IBM power 4 en el año 2000 se consideró innovador en los procesadores multinúcleo, existen alternativas como los sistemas multiprocesadores. Estos basados en placas madre que soportan dos o más procesadores, ofrecen un alto rendimiento, aunque un costo elevado.\n
+    Un microprocesador multinúcleo es aquel que integra uno o más procesadores independientes en un solo chip. Esta arquitectura permite el multiprocesamiento, ejecutando tareas simultáneamente en varios procesadores. \n Incluye los siguientes procesadores de Intel Pentium:
+    </string>
+    <string name="pentiumii">Pentium II (1997)</string>
+    <string name="infpentiumii">Con 7.5 millones de transistores, ofrecía rendimiento de código de 16 bits y a diferencias de otros modelos antiguos, este carecía de cache de segundo nivel rn donde permitía compartir fotos por internet.</string>
+    <string name="pentiumiix">Pentium II XEON (1998)</string>
+    <string name="infpentiumiix">En este procesador mejoro en rendimiento para computadoras de gama media, servidores y estaciones de trabajo. </string>
+    <string name="pentiumiiix">Pentium III XEON (1999)</string>
+    <string name="infpentiumiiix">A diferencia de los procesadores anteriores este hizo mejores con respecto a videos y fotos, especialmente para aplicaciones de video.</string>
+
+   <!-- Strings tema6 !-->
+    <string name="temaprincipal6">El chipset su evolución y la capacidad de una computadora</string>
+    <string name="infointro6_1">De acuerdo con (Monforte Chulín, s.f.) el chipset es un grupo de microchips que trabajan juntos como una sola unidad para controlar varias funciones de una computadora, como la comunicación entre el procesador, la memoria y la cache o el manejo de puertos.</string>
+    <string name="sub6.1">Características de los primeros chipsets</string>
+    <string name="info1niv6">Los chipsets antes tenían funciones sencillas y poco impacto al rendimiento</string>
+    <string name="info2niv6">El aumento a la complejidad en procesadores, memorias y periféricos ha incrementado notablemente la importancia del chipset.</string>
+    <string name="info3niv6">Un chipset de calidad es importante para maximizar el rendimiento del procesador.</string>
+    <string name="info4niv6">Permite realizar actualizaciones al sistema.</string>
+    <string name="info5niv6">Facilita el uso de tecnologías avanzadas de memoria y periféricos.</string>
+    <string name="info6niv6">Un buen chipset no garantizaba automáticamente una placa base de alta calidad.</string>
+    <string name="info7niv6">Los chipsets se dividen en dos partes principales:</string>
+    <string name="info8niv6">Puente Norte (Northbridge).</string>
+    <string name="info9niv6">Es la que gestiona la RAM, los gráficos y la comunicación entre los chipsets y procesador, principalmente requiere refrigeración.</string>
+    <string name="info10niv6">Puente sur  (Southbridge).</string>
+    <string name="info11niv6">Controla los puertos y conectores de entrada/salida de datos.</string>
+    <!--Strings tema6_2!-->
+
+    <string name="sub6.2">Las mejoras en la evolución de los chipsets. </string>
+    <string name="info1niv6_2">Su evolución ha mejorado el rendimiento, compatibilidad y costo de las computadoras. Se destacan las 5 mejoras más importantes:</string>
+    <string name="mejora1">ALI Aladdin V</string>
+    <string name="info2.1niv6_2">El chipset ALI Aladdin V es compatible con microprocesadores K6-2 y K6-3 de AMD y soporta una velocidad de bus de 100 MHz. A diferencia del MVP3 de VIA, la memoria caché de segundo nivel está integrada en el chipset, lo que reduce el costo de las placas base pero limita la flexibilidad de diseño.</string>
+    <string name="info2.2niv6_2">Incluye controladoras para canales IDE con protocolo UltraDMA, puertos USB, y conexiones para teclado y ratón PS/2. Puede manejar tamaños de memoria caché de segundo nivel entre 256 KB y 1 MB, inferior a los 2 MB que permiten los chipsets de VIA o SiS. Además, integra hardware para puertos serie, paralelo y controladora de disquetes, evitando la necesidad de circuitos adicionales. </string>
+    <string name="info2.3niv6_2">Además, integra hardware para puertos serie, paralelo y controladora de disquetes, evitando la necesidad de circuitos adicionales. </string>
+    <string name="mejora2">SiS 530</string>
+    <string name="info3.1niv6_2">El SiS 530 es el chipset más reciente de SiS para sistemas socket 7 y super socket 7, compatible con casi todos los microprocesadores de este tipo.</string>
+    <string name="info3.2niv6_2">Su controlador de caché de segundo nivel puede gestionar hasta 2 MB, mientras que la RAM máxima aprovechable es de 256 MB, con un límite total de 1,5 GB. Este chipset incluye un acelerador gráfico básico que soporta gráficos 2D y 3D, permitiendo asignar 2, 4 u 8 MB de RAM como memoria de vídeo.</string>
+    <string name="info3.3niv6_2">También cuenta con dos controladoras IDE con soporte Ultra DMA, puertos USB, y conexiones para teclado y ratón PS/2, además de compatibilidad con ACPI.</string>
+    <string name="mejora3">Intel 440BX, 440GX y 440ZX</string>
+    <string name="info4.1niv6_2">El 440BX fue el primer chipset para Pentium II que soportó el bus de 100 MHz, permitiendo configuraciones biprocesador y mejor gestión de energía ACPI.</string>
+    <string name="info4.2niv6_2">El 440GX es similar, pero se utiliza para microprocesadores Xeon en Slot 2 y permite direccionar más memoria RAM. El 440ZX es una versión reducida del 440BX, también a 100 MHz, pero con poca información disponible y sin placas base en el mercado.</string>
+    <string name="mejora4">Intel 450NX</string>
+    <string name="info5.1niv6_2">Diseñado para configuraciones multiprocesador con hasta cuatro Xeon, este chipset es el primero de Intel que soporta más de dos procesadores.</string>
+    <string name="info5.2niv6_2">Permite el uso de un bus de direcciones de 36 bits y la conexión de múltiples máquinas Xeon para crear configuraciones de tipo clúster.</string>
+    <string name="mejora5">VIA Apollo Pro y Apollo Pro Plus</string>
+    <string name="info6.1niv6_2">El Apollo Pro fue diseñado para el Pentium Pro, pero debido a problemas de patentes, no se comercializó.</string>
+    <string name="info6.2niv6_2">Con la llegada de los Pentium II y AGP, VIA actualizó el Apollo Pro a Apollo Pro Plus, que ahora es compatible con procesadores P6 y permite un bus del sistema a 100 MHz y soporte AGP. Incluye controladoras IDE y puertos USB estándar.  </string>
+    <string name="info7niv6_2">Además de los anteriores, existieron otros chipsets que aportaron diversas mejoras y soporte para estos procesadores, entre ellos:</string>
+    <string name="infochipsniv6_2">☑  VIA VP3 \n☑ VIA MVP3 \n☑ VIA MVP4 \n☑ Intel 440LX \n☑ Intel 440EX \n☑ Intel 440ZX-66 \n☑ Intel 440GX \n☑ Intel 440ZX \n☑ Acer Labs Aladdin Pro \n☑ VIA Apollo Pro \n☑ SiS 5600 \n☑ SiS 600/620</string>
+    <string name="info8niv6_2">Los Chipset más actuales son los siguientes:</string>
+    <string name="mejora6">Intel 810 y 810E</string>
+    <string name="info9.1niv6_2">Los chipsets Intel 810 y 810E representan el inicio de una nueva serie de Intel que abandona la estructura tradicional de Puente Norte y Puente Sur. En su lugar, Intel introduce el concepto de concentradores, conocido como Accelerated Hub Architecture.</string>
+    <string name="info9.2niv6_2">El chip principal, el 82810, funciona como el Memory Controller Hub (MCH), y también se le llama GMCH porque incluye un controlador gráfico en el mismo chip. En este nuevo enfoque, el antiguo Puente Sur es reemplazado por el I/O Controller Hub (ICH).</string>
+    <string name="mejora7">Chipset Intel® E8500</string>
+    <string name="info10.1niv6_2">El chipset Intel® E8500 es una plataforma de alto rendimiento que se ofrece para la familia de procesadores Intel® Xeon® de 64 bits.</string>
+    <string name="info10.2niv6_2">Esta plataforma MP de cuatro vías de sexta generación está diseñada para trabajar con CPU de dos núcleos, pero también es compatible con los procesadores de un núcleo actuales, lo que mejora el tiempo de servicio y ayuda a reducir el costo total de propiedad (TCO).</string>
+    <string name="info10.3niv6_2">Además, el E8500 proporciona un mejor rendimiento, mayor ancho de banda y flexibilidad, así como una mejor capacidad de gestión e integración de E/S en comparación con los chipsets MP de generaciones anteriores. Se presenta en varias configuraciones adecuadas para diferentes rangos de precios y aplicaciones.</string>
+    <string name="sub6.3">Las características de los chipsets actuales. </string>
+    <string name="info23.1niv6">La placa base es un componente fundamental en un ordenador, ya que se encarga de conectar e intercomunicar todos los demás elementos. En las placas modernas, muchos componentes que antes se añadían mediante tarjetas de expansión ahora están integrados. Con el avance de la tecnología, se han desarrollado placas base con menos circuitos integrados, pero que ofrecen más funciones que sus predecesoras.</string>
+    <string name="info23.2niv6">El conjunto de circuitos integrados en la placa se conoce como chipset, que se refiere a varios componentes diseñados para trabajar juntos de manera inseparable. A través de este chipset, fluye toda la información del ordenador.</string>
+    <string name="info24niv6">Las características son las siguientes:</string>
+    <string name="sub6.4">Desempeño de las computadoras actuales.</string>
+    <string name="info25niv6">El desempeño de una computadora se mide por el tiempo que tarda en completar tareas. Para un usuario individual, la mejor computadora es la que ejecuta un programa más rápido. Para un administrador de sistemas, la mejor es la que realiza más tareas en menos tiempo.  El tiempo de ejecución es, por lo tanto, la medida clave del desempeño computacional.</string>
+    <string name="eniac">eniac</string>
+    <string name="eniac2">eniac2</string>
+    <string name="imagen_relacionada_con_info3">Imagen relacionada con info3</string>
+    <string name="continuar_act1_1">Continuar</string>
+    <string name="microprocesador">Microprocesador</string>
+    <string name="microprocesador2">microprocesador</string>
+    <string name="microprocesador3">microprocesador</string>
+    <string name="continuar_act1_2">Continuar</string>
+    <string name="microprocesador1_3">microprocesador</string>
+    <string name="microprocesador1_4">microprocesador</string>
+    <string name="microprocesador1_1_4">microprocesador</string>
+    <string name="microprocesador2_1_4">microprocesador</string>
+    <string name="alu_unidad_de_control_y_registros">ALU,unidad de control y registros</string>
+    <string name="continuar2_1">Continuar</string>
+    <string name="registro2_1">Registro</string>
+    <string name="alu_unidad_de_control_y_registros1">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros2">ALU,unidad de control y registros</string>
+    <string name="unidad_de_control">unidad de control</string>
+    <string name="alu">ALU</string>
+    <string name="interconexiones">Interconexiones</string>
+    <string name="alu_unidad_de_control_y_registros2_2">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros1_2_2">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros2_2_2">ALU,unidad de control y registros</string>
+    <string name="continuar2_2">Continuar</string>
+    <string name="alu_unidad_de_control_y_registros2_3">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros1_2_3">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros2_2_3">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros3_2_3">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros4_2_3">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros5_2_3">ALU,unidad de control y registros</string>
+    <string name="continuar2_3">Continuar</string>
+    <string name="alu_unidad_de_control_y_registros2_4">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros1_2_4">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros2_2_4">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros3_2_4">ALU,unidad de control y registros</string>
+    <string name="alu_unidad_de_control_y_registros4_2_4">ALU,unidad de control y registros</string>
+    <string name="continuar2_4">Continuar</string>
+    <string name="continuar3_1">Continuar</string>
+    <string name="pipeline1">pipeline</string>
+    <string name="lenguaje_ensamblador">lenguaje ensamblador</string>
+    <string name="unidad_de_control1">unidad de control</string>
+    <string name="alu4_1">ALU</string>
+    <string name="lenguaje_ensamblador1">lenguaje ensamblador</string>
+    <string name="microprocesador4">microprocesador</string>
+    <string name="continuar1_3">Continuar</string>
+    <string name="continuar1_4">Continuar</string>
+    <string name="modelo">modelo</string>
+    <string name="tabla">tabla</string>
+    <string name="ias" />
+    <string name="buttonconti" />
+    <string name="univacI" />
+    <string name="univac1103" />
+    <string name="ibm701" />
+    <string name="segmentacion" />
+    <string name="analisis" />
+    <string name="alu1" />
+    <string name="bus" />
+    <string name="lenguaje" />
+    <string name="cpuint">\n</string>
+    <string name="tablaint" />
+    <string name="interaccion" />
+    <string name="multinucleo" />
+    <string name="chipset" />
+    <string name="info38niv1">Texto que quieres mostrar</string>
+    <string name="info39niv1">Otro texto</string>
+    <string name="codigoincydec">Código INC/DEC</string>
+    <string name="codigoadd">Código suma</string>
+    <string name="codigosub">Código resta</string>
+    <string name="codigoneg">Código negativo</string>
+    <string name="operandosmul">Operando multiplicación</string>
+    <string name="codigomul">Código multiplicación</string>
+    <string name="operandosdiv">Operando división</string>
+    <string name="codigodiv">Código división</string>
+    <string name="tablaand">Tabla AND</string>
+    <string name="codigoand">Código AND</string>
+    <string name="tablaor">Tabla OR</string>
+    <string name="codigoor">Código OR</string>
+    <string name="codigoor1">Tu texto aquí</string>
+    <string name="banderasor">Texto o descripción aquí</string>
+    <string name="tablaxor1">Texto de tabla XOR 1</string>
+    <string name="tablaxor2">Texto de tabla XOR 2</string>
+    <string name="codigoxor">Código XOR</string>
+    <string name="codigonot">Código NOT</string>
+    <string name="info">Información general</string>
+    <string name="mejoras">Mejoras disponibles</string>
+    <string name="masmejoras">Más mejoras</string>
+    <string name="infomejoras">Información de mejoras</string>
+    <string name="listamejoras">Lista de mejoras</string>
+    <string name="nivel_1">Nivel 1</string>
+    <string name="nivel_2">Nivel 2</string>
+    <string name="nivel_3">Nivel 3</string>
+    <string name="nivel_4">Nivel 4</string>
+    <string name="nivel_5">Nivel 5</string>
+    <string name="nivel_6">Nivel 6</string>
+    <string name="tema_1">Introducción</string>
+    <string name="tema_2">Arquitectura de Computadoras</string>
+    <string name="tema_3">Conjunto de instrucciones</string>
+    <string name="tema_4">Programación en lenguaje ensamblador</string>
+    <string name="tema_5">Microprocesador</string>
+    <string name="tema_6">Chipset</string>
+    <string name="tema_7">Prueba de fuego</string>
+    <string name="registrotit">Registro</string>
+    <string name="hint2">Correo electronico</string>
+    <string name="Continuar">Continuar</string>
+    <string name="respuesta4">respuesta adivinanza 4\n</string>
+    <string name="respuesta1">respuesta adivinanza 1\n</string>
+    <string name="respuesta2">Respuesta adivinanza 2\n</string>
+    <string name="respuesta3">Respuesta adivinanza 3</string>
+    <string name="desc_boton_regreso" />
+    <string name="el_grupo_de_im_genes_debes_hallar_nla_soluci_n_te_har_ganar">El grupo de imágenes debes hallar, \nla solución te hará ganar.</string>
+    <string name="elige_bien_y_con_destreza_n_y_no_pierdas_la_cabeza">Elige bien y con destreza, \n¡y no pierdas la cabeza!</string>
+    <string name="imagen1">"imagen 1 "</string>
+    <string name="imagen2">imagen 2\n</string>
+    <string name="imagen3">"imagen3 "</string>
+    <string name="on_a_prueba_tu_atenci_n_encuentra_la_combinaci_n">Pon atención, encuentra la combinación.</string>
+    <string name="texto_de_adivinanza">Texto de adivinanza</string>
+    <string name="emoticon_ojos">ojos moviendose\n</string>
+    <string name="descripcion_foto_perfil">usuario\n</string>
+    <string name="navigation_drawer_open">open\n</string>
+    <string name="navigation_drawer_close">close</string>
+    <string name="pon_a_prueba_tu_atenci_n_encuentra_la_combinaci_n">Pon a prueba tu atención, encuentra la combinación.</string>
+    <string name="nueva_descripcion">imagen 4 nivel 1</string>
+    <string name="la_arquitectura_harvard_utiliza_los_microcontroladores_pic_y_tiene_la_cpu_conectada_a_dos_memorias_una_principalmente_para_instrucciones_y_la_segunda_para_los_datos_por_medio_de_dos_buses_diferentes">La arquitectura Harvard utiliza los microcontroladores PIC y tiene la CPU conectada a dos memorias (Una principalmente para instrucciones y la segunda para los datos) por medio de dos buses diferentes.</string>
+    <string name="_3ra_imagen_de_segunda_generacion">3ra imagen de segunda generacion.</string>
+    <string name="tema1_prtf1">En los 50 y 60, la mayoría de las memorias se hacían con pequeños anillos de material ferromagnético, de un dieciseisavo de pulgada de diámetro. Los anillos se insertaban en mallas de cables finos engarzados en pequeños marcos. Se magnetizaba en un sentido el anillo (llamado núcleo) y representaba 1; magnetizado en el otro sentido, representaba 0.</string>
+    <string name="verdadazo_o_fracaso">¡Verdadazo o Fracaso!</string>
+    <string name="juega_con_atenci_n_y_haz_la_conexi_n">Juega con atención y haz la conexión</string>
+    <string name="continuar_relacion">Continuar</string>
+    <string name="texto">Texto</string>
+    <string name="propuestaVONM45">La propuesta apareció en la posición de Von Neumann, la cual resulta pertinente destacar en este momento [VONM45].</string>
+    <string name="boton_verdadero">VERDADERO</string>
+    <string name="boton_falso">falso\n</string>
+    <string name="introduccion_programacion">El lenguaje ensamblador es un lenguaje de programación de bajo nivel diseñado para una arquitectura específica, como x86 o
+ARM. Funciona como una representación simbólica del código máquina, donde cada instrucción en ensamblador corresponde a una operación del código máquina. Un programa ensamblador se traduce a código máquina mediante un ensamblador, generando un archivo que puede ser cargado en memoria y ejecutado por la computadora. ( Universidad Complutense de Madrid)</string>
+    <string name="introduccion_arquitecturaH">La arquitectura Harvard utiliza los microcontroladores PIC y tiene la CPU conectada a dos memorias (Una principalmente para instrucciones y la segunda para los datos) por medio de dos buses diferentes.</string>
+    <string name="preguntas_examen">Preguntas de examen.</string>
+    <string name="button1">Button 1</string>
+    <string name="button2">Button 2</string>
+    <string name="button3">Button 3</string>
+    <string name="button4">Button 4</string>
+    <string name="palabra">Palabra</string>
+    <string name="tu_debes_encontrar">Tú debes de encontrar:</string>
+    <string name="image_grupo">imagen segun la imagen que corresponda</string>
+    <string name="camino">camino</string>
+    <string name="libelula">libelula</string>
+    <string name="btn_regresar">Regresar</string>
+    <string name="btn_continuar">Continuar</string>
+
+    <string name="alerta">Icono de alerta </string>
+    <string name="objetivo">Objetivos del tema:</string>
+    <string name="mensaje">Este es el mensaje detallado de la alerta.</string>
+    <string name="ventajas_tema1_2">Las ventajas de esta arquitectura son:\n ► El tamaño de las instrucciones no está relacionado con el de los datos.\n ► El tiempo de acceso de las instrucciones puede suponerse con el de los datos, logrando una mayor velocidad en cada operación.</string>
+    <string name="desventajas_tema1_2">Las desventajas de esta arquitectura son:\n ► El hardware no puede manejar la combinación de las instrucciones del mismo ciclo, esto es llamado como riego estructural.\n ► Las instrucciones dependen de los resultados de otra instrucción previa, esto es llamado como riego de datos</string>
+    <string name="caracteristica1">★El chipset es crucial para el funcionamiento del ordenador, ya que controla la comunicación entre la CPU y otros dispositivos, como la memoria, los dispositivos IDE, puertos USB, y más. Cualquier acción de la CPU debe pasar a través del chipset.</string>
+    <string name="caracteristica2y3">★La calidad del diseño del chipset influye directamente en el rendimiento del sistema. Diferentes chipsets pueden ofrecer rendimientos distintos, incluso con el mismo procesador y otros componentes.\n★En los chipsets actuales, se ha avanzado mucho en la integración, reduciendo el número de circuitos integrados a solo unos pocos. Esto simplifica el diseño de la placa base y permite la inclusión de múltiples funciones en un solo chip.</string>
+    <string name="caracteristica4y5">★ Los principales fabricantes de chipsets incluyen a AMD, Intel, NVIDIA, VIA Technologies y otros.\n★ El Front Side Bus (FSB) se refiere al bus que conecta el procesador con el chipset, y su velocidad es determinada por el Puente Norte.</string>
+    <string name="sur">revisar6\n</string>
+    <string name="info4iv3">Las instrucciones load y store transfieren palabras completas (32 bits) entre memoria y registro. Cada una de esas instrucciones especifica un registro y una dirección de memoria. El registro, que es el destino de datos para cargar y fuente de datos para almacenar, se especifica en el campo rt de una instrucción de formato I.</string>
+    <string name="info7_1">En 1958 comenzó la era de la microelectrónica: la invención del circuito integrado. Este hecho define la tercera generación. \n Los elementos de un computador básico eran clasificados como:</string>
+    <string name="una_memoria_contiene">Una memoria contiene las instrucciones del programa (Memoria de Programa), y la otra almacena los datos (Memoria de Datos). Dado a que ambos buses son independientes tienen la funcionalidad de accedes de forma simultánea a la memoria de datos y a las instrucciones.</string>
+    <string name="imagendefuncionamiento">imagendeFuncionamiento</string>
+    <string name="todo">TODO</string>
+
+
+</resources>

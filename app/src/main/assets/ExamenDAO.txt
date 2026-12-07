@@ -1,0 +1,48 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class ExamenDAO {
+    private DBHelper dbHelper;
+
+    public ExamenDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarExamen(Examen examen) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_EXAM_NOMBRE, examen.getNombre());
+        values.put(DBHelper.COLUMN_EXAM_DESCRIPCION, examen.getDescripcion());
+
+        long id = db.insert(DBHelper.TABLE_EXAMS, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<Examen> obtenerExamenes() {
+        List<Examen> examenes = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_EXAMS, null, null, null, null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                Examen examen = new Examen();
+                examen.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_EXAM_ID)));
+                examen.setNombre(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_EXAM_NOMBRE)));
+                examen.setDescripcion(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_EXAM_DESCRIPCION)));
+                examenes.add(examen);
+            }
+            cursor.close();
+        }
+        db.close();
+        return examenes;
+    }
+
+}

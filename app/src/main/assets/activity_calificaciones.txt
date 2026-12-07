@@ -1,0 +1,73 @@
+En el conector puse otro nuevo dato y es el rol para que le profesor pueda ver los resultados hay 2 
+opciones 1 que sea por medio de la consola en android studio el problema es que debera instalar el programa (android studio)
+y la otra opcion es por medio de una interfaz que le saldra solo al profesor de 2 botones 1 de ellos les saldra la calificaciones de
+cada alumno con su respectiva calificacion de la actividad que relizo y en el otro son los resultados del examen 
+
+en este apartado pondre el diseño de la interfaz que digo para el cvs si no te convence esa idea se descarta y solo la parte de rol la eliminas 
+
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/calificaciones"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white">
+
+    <FrameLayout
+        android:id="@+id/navbar"
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:background="@drawable/gradient_toolbar">
+
+        <ImageView
+            android:id="@+id/icon_hamburguer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/hamburguer"
+            android:layout_gravity="start|center_vertical"
+            android:layout_marginStart="16dp" />
+
+    </FrameLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center">
+
+    <Button
+        android:id="@+id/btnDescargarActividades"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Descargar calificaciones actividades"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/buttongradient"
+        android:padding="20dp"
+        android:textSize="20sp"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnDescargarExamen"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="Descargar calificaciones de examen"
+        android:textColor="#FFFFFF"
+        android:background="@drawable/buttongradient"
+        android:padding="20dp"
+        android:textSize="20sp" />
+</LinearLayout>
+
+<FrameLayout
+android:layout_width="match_parent"
+android:layout_height="65dp"
+android:background="@drawable/gradient_toolbar">
+
+<View
+    android:id="@+id/footer_bar"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent" />
+</FrameLayout>
+    </LinearLayout>

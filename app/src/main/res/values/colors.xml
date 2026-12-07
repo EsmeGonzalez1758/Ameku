@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="azul">#2375EC</color>
+    <color name="gris">#757373</color>
+    <color name="fichaa">#87ABE1</color>
+    <color name="fichaexamen">#2A79EB</color>
+    <color name="backexam2">#87ABE1</color>
+    <color name="azulcla">#8AACDF</color>
+    <color name="gris1">#7A7474</color>
+    <color name="azulc">#81D4FA</color>
+    <color name="baige">#C0DBD8D8</color>
+</resources>

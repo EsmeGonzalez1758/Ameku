@@ -1,0 +1,40 @@
+package es.proyect.ameku;
+
+public class ResultadoExamen {
+    private int id;
+    private String correoUsuario;
+    private String nivel;
+    private int puntuacion;
+    private String fecha;
+    private int examenId;
+
+    public ResultadoExamen() {}
+
+    public ResultadoExamen(int id, String correoUsuario, String nivel, int puntuacion, String fecha, int examenId) {
+        this.id = id;
+        this.correoUsuario = correoUsuario;
+        this.nivel = nivel;
+        this.puntuacion = puntuacion;
+        this.fecha = fecha;
+        this.examenId = examenId;
+    }
+
+    // Getters y setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public String getCorreoUsuario() { return correoUsuario; }
+    public void setCorreoUsuario(String correoUsuario) { this.correoUsuario = correoUsuario; }
+
+    public String getNivel() { return nivel; }
+    public void setNivel(String nivel) { this.nivel = nivel; }
+
+    public int getPuntuacion() { return puntuacion; }
+    public void setPuntuacion(int puntuacion) { this.puntuacion = puntuacion; }
+
+    public String getFecha() { return fecha; }
+    public void setFecha(String fecha) { this.fecha = fecha; }
+
+    public int getExamenId() { return examenId; }
+    public void setExamenId(int examenId) { this.examenId = examenId; }
+}

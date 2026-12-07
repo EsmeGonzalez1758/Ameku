@@ -1,0 +1,51 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class RelacionColumnasDAO {
+    private DBHelper dbHelper;
+
+    public RelacionColumnasDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarRelacion(RelacionColumnas relacion) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_RELACION_GRUPO_ID, relacion.getGrupoId());
+        values.put(DBHelper.COLUMN_RELACION_IZQUIERDA, relacion.getColumnaIzquierda());
+        values.put(DBHelper.COLUMN_RELACION_DERECHA, relacion.getColumnaDerecha());
+
+        long id = db.insert(DBHelper.TABLE_RELACION_COLUMNAS, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<RelacionColumnas> obtenerRelacionesPorGrupo(int grupoId) {
+        List<RelacionColumnas> relaciones = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_RELACION_COLUMNAS, null, 
+            DBHelper.COLUMN_RELACION_GRUPO_ID + "=?", new String[]{String.valueOf(grupoId)}, 
+            null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                RelacionColumnas relacion = new RelacionColumnas();
+                relacion.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_RELACION_ID)));
+                relacion.setGrupoId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_RELACION_GRUPO_ID)));
+                relacion.setColumnaIzquierda(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_RELACION_IZQUIERDA)));
+                relacion.setColumnaDerecha(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_RELACION_DERECHA)));
+                relaciones.add(relacion);
+            }
+            cursor.close();
+        }
+        db.close();
+        return relaciones;
+    }
+}

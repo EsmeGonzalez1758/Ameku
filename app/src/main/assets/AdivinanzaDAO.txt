@@ -1,0 +1,46 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class AdivinanzaDAO {
+    private DBHelper dbHelper;
+
+    public AdivinanzaDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarAdivinanza(Adivinanza adivinanza) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_ADIVINANZA_TEXTO, adivinanza.getTexto());
+
+        long id = db.insert(DBHelper.TABLE_ADIVINANZA, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<Adivinanza> obtenerAdivinanzas() {
+        List<Adivinanza> adivinanzaList = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_ADIVINANZA, null, null, null, null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                Adivinanza adivinanza = new Adivinanza();
+                adivinanza.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_ADIVINANZA_ID)));
+                adivinanza.setTexto(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_ADIVINANZA_TEXTO)));
+                adivinanzaList.add(adivinanza);
+            }
+            cursor.close();
+        }
+        db.close();
+        return adivinanzaList;
+    }
+
+}

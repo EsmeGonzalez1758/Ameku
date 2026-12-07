@@ -1,0 +1,23 @@
+package es.proyect.ameku
+public class RelacionColumnas {
+    private int id;
+    private int grupoId;
+    private String columnaIzquierda;
+    private String columnaDerecha;
+    public RelacionColumnas() {}
+    public RelacionColumnas(int id, int grupoId, String columnaIzquierda, String columnaDerecha) {
+        this.id = id;
+        this.grupoId = grupoId;
+        this.columnaIzquierda = columnaIzquierda;
+        this.columnaDerecha = columnaDerecha;
+    }
+    // Getters y setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+    public int getGrupoId() { return grupoId; }
+    public void setGrupoId(int grupoId) { this.grupoId = grupoId; }
+    public String getColumnaIzquierda() { return columnaIzquierda; }
+    public void setColumnaIzquierda(String columnaIzquierda) { this.columnaIzquierda = columnaIzquierda; }
+    public String getColumnaDerecha() { return columnaDerecha; }
+    public void setColumnaDerecha(String columnaDerecha) { this.columnaDerecha = columnaDerecha; }
+}

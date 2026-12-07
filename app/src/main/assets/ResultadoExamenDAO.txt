@@ -1,0 +1,56 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class ResultadoExamenDAO {
+    private DBHelper dbHelper;
+
+    public ResultadoExamenDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarResultado(ResultadoExamen resultado) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_RESULTADO_EXAMEN_USUARIO, resultado.getCorreoUsuario());
+        values.put(DBHelper.COLUMN_RESULTADO_EXAMEN_NIVEL, resultado.getNivel());
+        values.put(DBHelper.COLUMN_RESULTADO_EXAMEN_PUNTAJE, resultado.getPuntuacion());
+        values.put(DBHelper.COLUMN_RESULTADO_EXAMEN_FECHA, resultado.getFecha());
+        values.put(DBHelper.COLUMN_RESULTADO_EXAMEN_EXAMEN_ID, resultado.getExamenId());
+
+        long id = db.insert(DBHelper.TABLE_RESULTADOS_EXAMEN, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<ResultadoExamen> obtenerResultadosPorUsuario(String correoUsuario) {
+        List<ResultadoExamen> resultados = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_RESULTADOS_EXAMEN, null, 
+            DBHelper.COLUMN_RESULTADO_EXAMEN_USUARIO + "=?", new String[]{correoUsuario}, 
+            null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                ResultadoExamen resultado = new ResultadoExamen();
+                resultado.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_EXAMEN_ID)));
+                resultado.setCorreoUsuario(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_EXAMEN_USUARIO)));
+                resultado.setNivel(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_EXAMEN_NIVEL)));
+                resultado.setPuntuacion(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_EXAMEN_PUNTAJE)));
+                resultado.setFecha(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_EXAMEN_FECHA)));
+                resultado.setExamenId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_RESULTADO_EXAMEN_EXAMEN_ID)));
+                resultados.add(resultado);
+            }
+            cursor.close();
+        }
+        db.close();
+        return resultados;
+    }
+
+}

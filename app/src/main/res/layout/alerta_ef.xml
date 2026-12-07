@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:backgroundTint="@color/white"
+    android:background="@drawable/fondo_redondeado"
+    tools:context=".alerta_ef"
+    android:id="@+id/mensajealert">
+
+    <LinearLayout
+        android:id="@+id/content_main_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/dialog_alerta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/objetivo"
+            android:layout_gravity="center_horizontal"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="@android:color/black"
+            android:shadowColor="#7F000000"
+            android:shadowDx="2"
+            android:shadowDy="2"
+            android:shadowRadius="3"
+            android:textAlignment="center"
+            />
+
+        <ImageView
+            android:id="@+id/dialog_icon"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp"
+            android:src="@drawable/libelula"
+            android:elevation="20dp"
+            android:contentDescription="@string/alerta"
+            />
+
+        <TextView
+            android:id="@+id/infoInstrucciones"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_gravity="center_horizontal"
+            android:text="@string/mensaje"
+            android:textSize="16sp"
+            android:textColor="@android:color/darker_gray"
+            android:textAlignment="center"
+            />
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/button_container"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:orientation="horizontal"
+        android:background="@drawable/btn_redondeado"
+        >
+
+        <Button
+            android:id="@+id/btn_regresar"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/btn_regresar"
+            android:textSize="16sp"
+
+            android:textColor="@android:color/white"
+            android:background="@android:color/transparent"
+            android:textAllCaps="false"
+            android:gravity="center"
+            android:foreground="?attr/selectableItemBackground"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_marginStart="0dp"
+            android:layout_marginEnd="0dp"     />
+
+        <View
+            android:id="@+id/button_separator"
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            android:background="@android:color/white"
+            android:alpha="0.5"
+            />
+        <Button
+            android:id="@+id/btn_continuar"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/btn_continuar"
+            android:textSize="16sp"
+            android:textColor="@android:color/white"
+            android:background="@android:color/transparent"
+            android:textAllCaps="false"
+            android:gravity="center"
+            android:foreground="?attr/selectableItemBackground"
+            style="?android:attr/borderlessButtonStyle"
+            android:layout_marginStart="0dp"
+            android:layout_marginEnd="0dp"     />
+
+    </LinearLayout>
+</LinearLayout>

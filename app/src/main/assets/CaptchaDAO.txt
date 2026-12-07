@@ -1,0 +1,47 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class CaptchaDAO {
+    private DBHelper dbHelper;
+
+    public CaptchaDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarCaptcha(Captcha captcha) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_ACTIVIDAD_PALABRA, captcha.getPalabra());
+        values.put(DBHelper.COLUMN_ACTIVIDAD_IMAGEN, captcha.getImagen());
+
+        long id = db.insert(DBHelper.TABLE_CAPTCHA, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<Captcha> obtenerCaptchas() {
+        List<Captcha> captchaList = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_CAPTCHA, null, null, null, null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                Captcha captcha = new Captcha();
+                captcha.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_ACTIVIDAD_ID)));
+                captcha.setPalabra(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_ACTIVIDAD_PALABRA)));
+                captcha.setImagen(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_ACTIVIDAD_IMAGEN)));
+                captchaList.add(captcha);
+            }
+            cursor.close();
+        }
+        db.close();
+        return captchaList;
+    }
+}

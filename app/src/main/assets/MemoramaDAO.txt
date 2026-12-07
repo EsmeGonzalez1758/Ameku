@@ -1,0 +1,50 @@
+package es.proyect.ameku;
+
+import android.content.ContentValues;
+import android.content.Context;
+import android.database.Cursor;
+import android.database.sqlite.SQLiteDatabase;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class MemoramaDAO {
+    private DBHelper dbHelper;
+
+    public MemoramaDAO(Context context) {
+        dbHelper = new DBHelper(context);
+    }
+
+    public long insertarMemorama(Memorama memorama) {
+        SQLiteDatabase db = dbHelper.getWritableDatabase();
+        ContentValues values = new ContentValues();
+        values.put(DBHelper.COLUMN_MEMORAMA_IMAGEN, memorama.getImagen());
+        values.put(DBHelper.COLUMN_MEMORAMA_TEXTO, memorama.getTexto());
+        values.put(DBHelper.COLUMN_MEMORAMA_PAREJA_ID, memorama.getParejaId());
+
+        long id = db.insert(DBHelper.TABLE_MEMORAMA, null, values);
+        db.close();
+        return id;
+    }
+
+    public List<Memorama> obtenerMemorama() {
+        List<Memorama> memoramaList = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(DBHelper.TABLE_MEMORAMA, null, null, null, null, null, null);
+
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                Memorama memorama = new Memorama();
+                memorama.setId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_MEMORAMA_ID)));
+                memorama.setImagen(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_MEMORAMA_IMAGEN)));
+                memorama.setTexto(cursor.getString(cursor.getColumnIndex(DBHelper.COLUMN_MEMORAMA_TEXTO)));
+                memorama.setParejaId(cursor.getInt(cursor.getColumnIndex(DBHelper.COLUMN_MEMORAMA_PAREJA_ID)));
+                memoramaList.add(memorama);
+            }
+            cursor.close();
+        }
+        db.close();
+        return memoramaList;
+    }
+
+}
